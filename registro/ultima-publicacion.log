@@ -1,23 +1,26 @@
-fecha: 2026-11-27T12:22:57Z
-commit: 2dc1237c3cdc72d13b4817dc9f095261a15478e2
+fecha: 2026-11-30T12:23:36Z
+commit: 450e4b354f87ee34798b9c83f1d0f5c172f763fb
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/45998052573
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/46418073261
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/mercadotecnia/presupuesto-de-marketing-2027.md 
+Argumentos: content/noticias/cadenas-de-suministro-responsables-proveedores.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: presupuesto de marketing
-  + etiqueta creada: plan de marketing 2027
-  + etiqueta creada: inversión publicitaria
-  + etiqueta creada: Gartner
-  + etiqueta creada: IAB México
-  + portada generada con Gemini (gemini-nano-banana-2.1): images/presupuesto-de-marketing-2027-portada.jpg
-  + imagen subida: presupuesto-de-marketing-2027-portada.jpg (id 9554)
-content/mercadotecnia/presupuesto-de-marketing-2027.md: post creada (publish) id=9555 https://www.publi20.com/mercadotecnia/marketing-digital/presupuesto-de-marketing-2027/
-  SEO Rank Math: 200 palabra clave: presupuesto de marketing
+  + etiqueta creada: Koprimo
+  + etiqueta creada: cadenas de suministro
+  + etiqueta creada: proveedores industriales
+  + etiqueta creada: sostenibilidad
+  + etiqueta creada: trazabilidad
+  + etiqueta creada: gestión de riesgos
+  + etiqueta creada: PwC
+  + etiqueta creada: Sphera
+  + portada generada con Gemini (gemini-nano-banana-2.1): images/cadenas-de-suministro-responsables-proveedores-portada.jpg
+  + imagen subida: cadenas-de-suministro-responsables-proveedores-portada.jpg (id 9564)
+content/noticias/cadenas-de-suministro-responsables-proveedores.md: post creada (publish) id=9565 https://www.publi20.com/noticias/cadenas-de-suministro-responsables-proveedores/
+  SEO Rank Math: 200 palabra clave: cadenas de suministro responsables
