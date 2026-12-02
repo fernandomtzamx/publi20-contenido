@@ -1,26 +1,20 @@
-fecha: 2026-11-30T12:23:36Z
-commit: 450e4b354f87ee34798b9c83f1d0f5c172f763fb
+fecha: 2026-12-02T12:33:16Z
+commit: 5510bb47a44e0f70c45d07de37d885164fd6a073
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/46418073261
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/46882198313
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/noticias/cadenas-de-suministro-responsables-proveedores.md 
+Argumentos: content/rankings/agencias-de-publicidad-leon-bajio.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: Koprimo
-  + etiqueta creada: cadenas de suministro
-  + etiqueta creada: proveedores industriales
-  + etiqueta creada: sostenibilidad
-  + etiqueta creada: trazabilidad
-  + etiqueta creada: gestión de riesgos
-  + etiqueta creada: PwC
-  + etiqueta creada: Sphera
-  + portada generada con Gemini (gemini-nano-banana-2.1): images/cadenas-de-suministro-responsables-proveedores-portada.jpg
-  + imagen subida: cadenas-de-suministro-responsables-proveedores-portada.jpg (id 9564)
-content/noticias/cadenas-de-suministro-responsables-proveedores.md: post creada (publish) id=9565 https://www.publi20.com/noticias/cadenas-de-suministro-responsables-proveedores/
-  SEO Rank Math: 200 palabra clave: cadenas de suministro responsables
+  + etiqueta creada: León
+  + etiqueta creada: Guanajuato
+  + etiqueta creada: Bajío
+  + imagen subida: agencias-de-publicidad-leon-bajio-portada.png (id 9574)
+content/rankings/agencias-de-publicidad-leon-bajio.md: post creada (publish) id=9575 https://www.publi20.com/rankings/agencias-de-publicidad-leon-bajio/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en leon gto
