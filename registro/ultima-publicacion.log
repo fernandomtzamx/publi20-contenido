@@ -1,20 +1,22 @@
-fecha: 2026-12-02T12:33:16Z
-commit: 5510bb47a44e0f70c45d07de37d885164fd6a073
+fecha: 2026-12-04T12:19:09Z
+commit: 53c4d9783a448e1e214faacae9e0e2d88ad898ed
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/46882198313
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/47333007970
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/rankings/agencias-de-publicidad-leon-bajio.md 
+Argumentos: content/emprendimiento/validar-idea-de-negocio.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: León
-  + etiqueta creada: Guanajuato
-  + etiqueta creada: Bajío
-  + imagen subida: agencias-de-publicidad-leon-bajio-portada.png (id 9574)
-content/rankings/agencias-de-publicidad-leon-bajio.md: post creada (publish) id=9575 https://www.publi20.com/rankings/agencias-de-publicidad-leon-bajio/
-  SEO Rank Math: 200 palabra clave: agencias de publicidad en leon gto
+  + etiqueta creada: validar idea de negocio
+  + etiqueta creada: producto mínimo viable
+  + etiqueta creada: investigación de mercado
+  + etiqueta creada: INEGI
+  + portada generada con Gemini (gemini-nano-banana-2.1): images/validar-idea-de-negocio-portada.jpg
+  + imagen subida: validar-idea-de-negocio-portada.jpg (id 9584)
+content/emprendimiento/validar-idea-de-negocio.md: post creada (publish) id=9585 https://www.publi20.com/emprendimiento/pymes/validar-idea-de-negocio/
+  SEO Rank Math: 200 palabra clave: validar idea de negocio
