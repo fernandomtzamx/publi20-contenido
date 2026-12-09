@@ -1,25 +1,19 @@
-fecha: 2026-12-07T12:18:56Z
-commit: b11759fc789480fd36778cc882498ea35f906ce9
+fecha: 2026-12-09T12:28:08Z
+commit: accd773d9fbadaa63f5d8c1a1fa50568a274ed1e
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/47818661207
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/48301831814
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/noticias/liderazgo-estrategico-lecciones-tiburones.md 
+Argumentos: content/rankings/agencias-performance-marketing-mexico.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: Gerardo del Villar
-  + etiqueta creada: liderazgo estratégico
-  + etiqueta creada: propósito empresarial
-  + etiqueta creada: toma de decisiones
-  + etiqueta creada: gestión de crisis
-  + etiqueta creada: Harvard Business Review
-  + etiqueta creada: EY
-  + portada generada con Gemini (gemini-nano-banana-2.1): images/liderazgo-estrategico-lecciones-tiburones-portada.jpg
-  + imagen subida: liderazgo-estrategico-lecciones-tiburones-portada.jpg (id 9594)
-content/noticias/liderazgo-estrategico-lecciones-tiburones.md: post creada (publish) id=9595 https://www.publi20.com/noticias/liderazgo-estrategico-lecciones-tiburones/
-  SEO Rank Math: 200 palabra clave: liderazgo estratégico
+  + etiqueta creada: agencias de pauta digital
+  + etiqueta creada: Google Partner Premier
+  + imagen subida: agencias-performance-marketing-mexico-portada.png (id 9604)
+content/rankings/agencias-performance-marketing-mexico.md: post creada (publish) id=9605 https://www.publi20.com/rankings/agencias-performance-marketing-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de pauta digital mexico
