@@ -1,19 +1,22 @@
-fecha: 2026-12-09T12:28:08Z
-commit: accd773d9fbadaa63f5d8c1a1fa50568a274ed1e
+fecha: 2026-12-11T12:24:37Z
+commit: 93bcf50a4fff4cf17e1b41b3e55792a227cf0594
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/48301831814
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/48781934546
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/rankings/agencias-performance-marketing-mexico.md 
+Argumentos: content/publicidad/tendencias-publicidad-marketing-2027.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: agencias de pauta digital
-  + etiqueta creada: Google Partner Premier
-  + imagen subida: agencias-performance-marketing-mexico-portada.png (id 9604)
-content/rankings/agencias-performance-marketing-mexico.md: post creada (publish) id=9605 https://www.publi20.com/rankings/agencias-performance-marketing-mexico/
-  SEO Rank Math: 200 palabra clave: agencias de pauta digital mexico
+  + etiqueta creada: tendencias de marketing 2027
+  + etiqueta creada: tendencias de publicidad
+  + etiqueta creada: retail media
+  + etiqueta creada: CTV
+  + portada generada con Gemini (gemini-nano-banana-2.1): images/tendencias-publicidad-marketing-2027-portada.jpg
+  + imagen subida: tendencias-publicidad-marketing-2027-portada.jpg (id 9614)
+content/publicidad/tendencias-publicidad-marketing-2027.md: post creada (publish) id=9615 https://www.publi20.com/publicidad/guias/tendencias-publicidad-marketing-2027/
+  SEO Rank Math: 200 palabra clave: tendencias de marketing 2027
