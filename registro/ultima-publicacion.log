@@ -1,8 +1,8 @@
-fecha: 2026-12-21T12:25:30Z
-commit: 4c996036bb1befe7dacbd42051a9a60e11943f8b
+fecha: 2026-12-21T12:33:57Z
+commit: cf7958b854d6af60e26857502d9eaa90ab4ea335
 evento: push
 resultado: failure
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/50800108989
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/50801530426
 ---
 WP_URL: presente
 WP_USER: presente
@@ -11,4 +11,4 @@ GEMINI_API_KEY: presente
 Argumentos: content/negocios/marketing-automotriz-retail-digital.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Aviso: /wp-json/ no devolvió JSON
-DIAGNÓSTICO: el servidor respondió 200 sin JSON (posible bloqueo o caché). server=openresty/1.31.1.1 | inicio: '<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="GwAzxvvmUl8VAJdgps3icg==">\n      (function(){\n '
+DIAGNÓSTICO: el servidor respondió 200 sin JSON (posible bloqueo o caché). server=openresty/1.31.1.1 | inicio: '<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="3CMYUwpyYHo/7Iz8EmqagQ==">\n      (function(){\n '
