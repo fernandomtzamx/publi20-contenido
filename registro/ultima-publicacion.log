@@ -1,22 +1,14 @@
-fecha: 2026-12-11T12:24:37Z
-commit: 93bcf50a4fff4cf17e1b41b3e55792a227cf0594
+fecha: 2026-12-21T12:25:30Z
+commit: 4c996036bb1befe7dacbd42051a9a60e11943f8b
 evento: push
-resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/48781934546
+resultado: failure
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/50800108989
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/publicidad/tendencias-publicidad-marketing-2027.md 
+Argumentos: content/negocios/marketing-automotriz-retail-digital.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
-Métodos de autenticación anunciados: application-passwords
-Conectado como soporte (roles: administrator)
-  + etiqueta creada: tendencias de marketing 2027
-  + etiqueta creada: tendencias de publicidad
-  + etiqueta creada: retail media
-  + etiqueta creada: CTV
-  + portada generada con Gemini (gemini-nano-banana-2.1): images/tendencias-publicidad-marketing-2027-portada.jpg
-  + imagen subida: tendencias-publicidad-marketing-2027-portada.jpg (id 9614)
-content/publicidad/tendencias-publicidad-marketing-2027.md: post creada (publish) id=9615 https://www.publi20.com/publicidad/guias/tendencias-publicidad-marketing-2027/
-  SEO Rank Math: 200 palabra clave: tendencias de marketing 2027
+Aviso: /wp-json/ no devolvió JSON
+DIAGNÓSTICO: el servidor respondió 200 sin JSON (posible bloqueo o caché). server=openresty/1.31.1.1 | inicio: '<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="GwAzxvvmUl8VAJdgps3icg==">\n      (function(){\n '
