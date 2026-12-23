@@ -3,7 +3,7 @@ title: "Agencias de publicidad en Tijuana y Baja California 2026: 8 verificadas"
 slug: agencias-de-publicidad-tijuana
 type: post
 status: publish
-date: 2026-12-23 06:40
+date: 2026-12-23 06:28
 excerpt: "Agencias de publicidad en Tijuana y Mexicali con sede comprobada: marketing digital, sitios, pauta y marca para un mercado binacional, con fuentes y qué preguntar."
 categories: [rankings]
 tags: [agencias de publicidad, Tijuana, Mexicali, Baja California, marketing digital, rankings 2026]
