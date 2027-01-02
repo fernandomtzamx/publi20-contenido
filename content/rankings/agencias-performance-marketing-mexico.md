@@ -1,5 +1,5 @@
 ---
-title: "Agencias de pauta digital en México 2026: 8 de performance, con fuentes"
+title: "Agencias de pauta digital en México 2026: 7 de performance, con fuentes"
 slug: agencias-performance-marketing-mexico
 type: post
 status: publish
@@ -9,10 +9,10 @@ categories: [rankings]
 tags: [agencias de pauta digital, performance marketing, Google Ads, Meta Ads, Google Partner Premier, rankings 2026]
 palabra_clave: "agencias de pauta digital mexico"
 portada: plantilla
-featured_image: images/agencias-performance-marketing-mexico-portada.png
+featured_image: images/agencias-performance-marketing-mexico-portada-v2.png
 featured_alt: "Portada del ranking 2026 de agencias de pauta digital y performance marketing en México de Publi2.0"
 portada_kicker: "RANKING 2026"
-portada_stat: "8"
+portada_stat: "7"
 portada_stat_label: "agencias verificadas"
 ---
 
@@ -20,11 +20,11 @@ Todas las agencias de pauta digital te prometen lo mismo: "bajamos tu costo por 
 
 El problema es que, en pauta, cualquiera puede abrir una cuenta de Google Ads y otra de Meta, ponerse "agencia de performance" en la biografía y cobrar. La diferencia entre un equipo serio y un sobrino entusiasta no se ve en la propuesta. Se ve en el tercer mes, cuando los clics siguen llegando y las ventas no.
 
-Por eso este ranking parte de una señal que no se compra con un logo bonito: la insignia **Google Partner Premier 2026**, más una sede comprobable en México y al menos una fuente externa. Son 8 agencias, en dos grupos, y al final las preguntas que te ahorran un año de pauta tirada.
+Por eso este ranking parte de una señal que no se compra con un logo bonito: la insignia **Google Partner Premier 2026**, más una sede comprobable en México y al menos una fuente externa. Son 7 agencias, en dos grupos, y al final las preguntas que te ahorran un año de pauta tirada.
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
-- Son 8 agencias de pauta digital con operación en México, todas en la lista Google Partner Premier 2026 que publicó Marketing4eCommerce.
+- Son 7 agencias de pauta digital con operación en México, todas en la lista Google Partner Premier 2026 que publicó Marketing4eCommerce.
 - Están en dos grupos: consultoras con matriz fuera de México y operación aquí, e independientes mexicanas especializadas en pauta.
 - Ninguna aparece en nuestros otros rankings: si buscas a Epa Digital, Lievant, Posición Uno o Pubsa, ya están en otras listas.
 - El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
@@ -84,17 +84,6 @@ Aparece como "Julius2grow" en la [lista Google Partner Premier 2026](https://mar
 ## Independientes mexicanas especializadas en pauta
 
 Aquí la conversación es más corta: cuánto inviertes, cuánto te cuesta cada venta o cada prospecto y qué van a cambiar la próxima semana. Revisa la vigencia de cada insignia en los directorios de Google y Meta antes de firmar.
-
-### ABC Digital (by ABCW)
-
-Fundada en 2014, con oficinas en Av. Jaime Balmes 11, Polanco, y más de 200 colaboradores, según [su perfil en Clutch](https://clutch.co/profile/abc-digital-abcw), donde menciona a Playa Resorts, EY, Energizer, Maple Bear y Panasonic entre sus clientes. Ahí se declara Google Premier Partner, Meta Business Partner y socio de HubSpot; su [ficha en el ecosistema de HubSpot](https://ecosystem.hubspot.com/es/marketplace/solutions/abcwglobal) confirma que es Solutions Partner.
-
-Aparece como "ABC Digital (By ABCW)" en la [lista Google Partner Premier 2026](https://marketing4ecommerce.mx/google-partner-premier-en-mexico/). Ojo: en el ranking de agencias de performance de Marketing4eCommerce aparece marcada como opción patrocinada de ese medio, así que no lo tomamos como fuente independiente.
-
-- **Sede:** Polanco, Miguel Hidalgo, Ciudad de México
-- **Especialidad:** pauta en Google, Meta, LinkedIn, TikTok y Amazon, con SEO y CRM
-- **Ideal para:** empresas medianas que quieren pauta y HubSpot con el mismo proveedor
-- **Sitio:** [abcdigital.mx](https://abcdigital.mx/)
 
 ### Adview
 
@@ -169,7 +158,6 @@ Separa siempre tres cosas: la cuota de la agencia, la inversión en medios (que 
 | Alkemy Latam | Consultora internacional | CDMX | Performance con datos y tecnología |
 | Azurally | Consultora internacional | CDMX (matriz en Madrid) | Pauta, SEO y búsqueda con IA |
 | Julius | Consultora internacional | Monterrey | Equipos dedicados nearshore |
-| ABC Digital | Independiente | CDMX | Pauta multiplataforma y HubSpot |
 | Adview | Independiente | Guadalajara | Pauta para comercio electrónico y Shopify |
 | Arroba System | Independiente | CDMX | Google Ads y herramientas de Google |
 | CleverClick 360 | Independiente | CDMX | Prospectos con pago por resultado |
@@ -193,6 +181,6 @@ La que ya resolvió un problema parecido al tuyo. Si vendes en línea, empieza p
 
 Sí. La agencia debe tener acceso como administradora, pero la propiedad de las cuentas de Google Ads, Meta y TikTok, y de la analítica, tiene que ser tuya. Es lo primero que conviene dejar por escrito.
 
-Antes de llamar a cualquiera de estas 8 agencias, anota tu costo máximo aceptable por venta o por prospecto. Con ese número en la mano, la primera reunión deja de ser una presentación y se vuelve una negociación.
+Antes de llamar a cualquiera de estas 7 agencias, anota tu costo máximo aceptable por venta o por prospecto. Con ese número en la mano, la primera reunión deja de ser una presentación y se vuelve una negociación.
 
 <p class="p20-credito">Fecha de corte: diciembre de 2026. ¿Tu empresa debería estar aquí o cambió un dato? Escríbenos a <a href="mailto:contacto@publi20.com">contacto@publi20.com</a> con la fuente y lo revisamos.</p>

@@ -13,6 +13,8 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REQ = ["title", "slug", "type", "status", "excerpt"]
+# Empresas que el editor pidió no incluir en ningún ranking
+EXCLUIDAS = re.compile(r"\babc[\s_-]*digital|\babcw", re.I)
 
 
 _INDEX = None
@@ -47,6 +49,8 @@ def check(path):
         if not meta.get("date") and meta.get("layout") != "raw" and not meta.get("legado"):
             warns.append("sin fecha programada")
         cats = [str(c) for c in meta.get("categories") or []]
+        if "rankings" in cats and EXCLUIDAS.search(text):
+            errs.append("incluye una empresa excluida por el editor (ver docs/rankings-instrucciones.md)")
         portada = meta.get("portada", "plantilla" if "rankings" in cats else "gemini")
         img = meta.get("featured_image")
         if portada == "ninguna":

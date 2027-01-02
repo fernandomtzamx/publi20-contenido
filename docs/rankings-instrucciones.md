@@ -8,6 +8,7 @@ Un ranking de Publi2.0 es una **selección curada con metodología pública**. N
 
 - **Prohibido inventar:** ni cifras, ni clientes, ni premios, ni años de fundación, ni número de empleados. Si no encuentras la fuente, no lo escribas.
 - **Una empresa sin sitio web activo o sin rastro verificable no entra**, aunque la gente la busque.
+- **Empresas excluidas por indicación del editor:** ABC Digital y ABCW (abcdigital.mx, holding ABCW) no aparecen en ningún ranking, ni nuevo ni actualizado, ni en la tabla, ni en el texto. La lista vive en `EXCLUIDAS` de `scripts/lint.py`, que marca error si aparecen. No hace falta explicarlo en la nota.
 - **Clientes:** solo los que la propia empresa muestra en su sitio o los que aparecen en un premio o nota de prensa, con enlace.
 - **Nada de opiniones disfrazadas de hecho.** "Ideal para" se basa en la especialidad que la empresa declara.
 - **Orden:** agrupa por tipo (por ejemplo: grupos internacionales, independientes, boutiques) y, dentro de cada grupo, en orden alfabético. Dilo en la metodología: "el orden dentro de cada grupo es alfabético; no es una calificación". No inventes puntuaciones.

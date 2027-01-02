@@ -80,8 +80,20 @@ class WP:
     def whoami(self):
         import time
         params = {"context": "edit", "_nc": str(int(time.time() * 1000))}
-        r = self.s.get(f"{self.api}/users/me", params=params, timeout=30,
-                       headers={"Cache-Control": "no-cache", "Pragma": "no-cache"})
+        # El hosting a veces responde 200 con una página de verificación en vez de JSON.
+        # Es temporal: se reintenta durante unos 10 minutos antes de darlo por fallido.
+        for espera in (30, 60, 90, 120, 150, 150, 0):
+            params["_nc"] = str(int(time.time() * 1000))
+            r = self.s.get(f"{self.api}/users/me", params=params, timeout=30,
+                           headers={"Cache-Control": "no-cache", "Pragma": "no-cache"})
+            if r.status_code != 200 or not espera:
+                break
+            try:
+                r.json()
+                break
+            except ValueError:
+                print(f"Aviso: el servidor respondió sin JSON; reintento en {espera} s", flush=True)
+                time.sleep(espera)
         if r.status_code == 200:
             try:
                 return r.json()
