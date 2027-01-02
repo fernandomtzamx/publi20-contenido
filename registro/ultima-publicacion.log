@@ -1,15 +1,128 @@
-fecha: 2027-01-02T15:05:47Z
-commit: 6c23f7fb1f122bf29686d9254b963d668997feba
+fecha: 2027-01-02T15:24:07Z
+commit: 0507ff4fd29c849f65a5b2e60935779eaa7cbed9
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/53314883621
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/53316863931
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/paginas/noticias.md 
+Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Conectado como Fernando Arturo Martínez Aguilar (roles: administrator)
+Perfil del usuario conectado: nombre público 'Fernando Arturo Martínez Aguilar'
+Categoría actualizada: publicidad -> Publicidad
+Categoría actualizada: creatividad -> Creatividad
+Categoría actualizada: medios -> Medios
+Categoría actualizada: guias -> Guías
+Categoría actualizada: mercadotecnia -> Mercadotecnia
+Categoría actualizada: marketing-digital -> Marketing digital
+Categoría actualizada: investigacion-de-mercados -> Investigación de mercados
+Categoría actualizada: negocios -> Negocios
+Categoría actualizada: automotriz -> Automotriz
+Categoría actualizada: comercio-electronico -> Comercio electrónico
+Categoría actualizada: emprendimiento -> Emprendimiento
+Categoría actualizada: productividad -> Productividad
+Categoría actualizada: liderazgo -> Liderazgo
+Categoría actualizada: pymes -> Pymes
+Categoría actualizada: ventas -> Ventas
+Categoría actualizada: rankings -> Rankings
+Categoría actualizada: noticias -> Noticias
+Comentarios cerrados en 0 entradas o páginas
+Ajustes del sitio: comentarios y pingbacks desactivados por defecto
+Argumentos: content/noticias/liderazgo-estrategico-lecciones-tiburones.md content/paginas/noticias.md content/publicidad/revistas-de-publicidad-mexico.md content/rankings/agencias-btl-promotoria-mexico.md content/rankings/agencias-de-marketing-mexico.md content/rankings/agencias-de-medios-mexico.md content/rankings/agencias-de-publicidad-cdmx.md content/rankings/agencias-de-publicidad-guadalajara.md content/rankings/agencias-de-publicidad-leon-bajio.md content/rankings/agencias-de-publicidad-mexico.md content/rankings/agencias-de-publicidad-monterrey.md content/rankings/agencias-de-publicidad-por-estado.md content/rankings/agencias-de-publicidad-puebla.md content/rankings/agencias-de-publicidad-queretaro.md content/rankings/agencias-de-publicidad-tijuana.md content/rankings/agencias-inbound-marketing-mexico.md content/rankings/agencias-influencer-marketing-mexico.md content/rankings/agencias-investigacion-de-mercados-mexico.md content/rankings/agencias-marketing-digital-mexico.md content/rankings/agencias-performance-marketing-mexico.md content/rankings/agencias-relaciones-publicas-mexico.md content/rankings/agencias-seo-mexico.md content/rankings/agencias-trade-marketing-mexico.md content/rankings/casas-productoras-mexico.md content/rankings/empresas-publicidad-exterior-mexico.md content/rankings/estudios-diseno-branding-mexico.md content/rankings/estudios-doblaje-locucion-mexico.md content/rankings/grupos-radiofonicos-mexico.md content/rankings/productoras-animacion-motion-graphics-mexico.md content/rankings/productoras-de-eventos-mexico.md content/rankings/proveedores-pop-promocionales-mexico.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
+  = imagen reutilizada: liderazgo-estrategico-lecciones-tiburones-portada (id 9594)
+content/noticias/liderazgo-estrategico-lecciones-tiburones.md: post actualizada (publish) id=9595 https://www.publi20.com/noticias/liderazgo-estrategico-lecciones-tiburones/
+  SEO Rank Math: 200 palabra clave: liderazgo estratégico
 content/paginas/noticias.md: page actualizada (publish) id=9419 https://www.publi20.com/noticias/
+  = imagen reutilizada: revistas-de-publicidad-mexico-portada (id 9493)
+content/publicidad/revistas-de-publicidad-mexico.md: post actualizada (publish) id=9494 https://www.publi20.com/publicidad/medios/revistas-de-publicidad-mexico/
+  SEO Rank Math: 200 palabra clave: revista publicitaria
+  = imagen reutilizada: agencias-btl-promotoria-mexico-portada (id 9158)
+content/rankings/agencias-btl-promotoria-mexico.md: post actualizada (publish) id=9159 https://www.publi20.com/rankings/agencias-btl-promotoria-mexico/
+  SEO Rank Math: 200 palabra clave: agencia de promotoria
+  = imagen reutilizada: agencias-de-marketing-mexico-portada (id 9160)
+content/rankings/agencias-de-marketing-mexico.md: post actualizada (publish) id=9161 https://www.publi20.com/rankings/agencias-de-marketing-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de comunicacion en mexico
+  = imagen reutilizada: agencias-de-medios-mexico-portada (id 9162)
+content/rankings/agencias-de-medios-mexico.md: post actualizada (publish) id=9163 https://www.publi20.com/rankings/agencias-de-medios-mexico/
+  SEO Rank Math: 200 palabra clave: empresa de medios
+  = imagen reutilizada: agencias-de-publicidad-cdmx-portada (id 9140)
+content/rankings/agencias-de-publicidad-cdmx.md: post actualizada (publish) id=9141 https://www.publi20.com/rankings/agencias-de-publicidad-cdmx/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en la ciudad de mexico
+  = imagen reutilizada: agencias-de-publicidad-guadalajara-portada (id 9349)
+content/rankings/agencias-de-publicidad-guadalajara.md: post actualizada (publish) id=9350 https://www.publi20.com/rankings/agencias-de-publicidad-guadalajara/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en guadalajara
+  = imagen reutilizada: agencias-de-publicidad-leon-bajio-portada (id 9574)
+content/rankings/agencias-de-publicidad-leon-bajio.md: post actualizada (publish) id=9575 https://www.publi20.com/rankings/agencias-de-publicidad-leon-bajio/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en leon gto
+  = imagen reutilizada: agencias-de-publicidad-mexico-portada (id 9142)
+content/rankings/agencias-de-publicidad-mexico.md: post actualizada (publish) id=9143 https://www.publi20.com/rankings/agencias-de-publicidad-mexico/
+  SEO Rank Math: 200 palabra clave: agencia de publicidad
+  = imagen reutilizada: agencias-de-publicidad-monterrey-portada (id 9144)
+content/rankings/agencias-de-publicidad-monterrey.md: post actualizada (publish) id=9145 https://www.publi20.com/rankings/agencias-de-publicidad-monterrey/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en nuevo leon
+  = imagen reutilizada: agencias-de-publicidad-por-estado-portada (id 9196)
+content/rankings/agencias-de-publicidad-por-estado.md: post actualizada (publish) id=9197 https://www.publi20.com/rankings/agencias-de-publicidad-por-estado/
+  SEO Rank Math: 200 palabra clave: publicidad nuevo laredo
+  = imagen reutilizada: agencias-de-publicidad-puebla-portada (id 9483)
+content/rankings/agencias-de-publicidad-puebla.md: post actualizada (publish) id=9484 https://www.publi20.com/rankings/agencias-de-publicidad-puebla/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en puebla
+  = imagen reutilizada: agencias-de-publicidad-queretaro-portada (id 9198)
+content/rankings/agencias-de-publicidad-queretaro.md: post actualizada (publish) id=9199 https://www.publi20.com/rankings/agencias-de-publicidad-queretaro/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en queretaro
+  = imagen reutilizada: agencias-de-publicidad-tijuana-portada (id 10002)
+content/rankings/agencias-de-publicidad-tijuana.md: post actualizada (publish) id=10003 https://www.publi20.com/rankings/agencias-de-publicidad-tijuana/
+  SEO Rank Math: 200 palabra clave: agencias de publicidad en tijuana
+  = imagen reutilizada: agencias-inbound-marketing-mexico-portada-14 (id 9331)
+content/rankings/agencias-inbound-marketing-mexico.md: post actualizada (publish) id=9147 https://www.publi20.com/rankings/agencias-inbound-marketing-mexico/
+  SEO Rank Math: 200 palabra clave: agencia de inbound marketing mexico
+  = imagen reutilizada: agencias-influencer-marketing-mexico-portada (id 9445)
+content/rankings/agencias-influencer-marketing-mexico.md: post actualizada (publish) id=9446 https://www.publi20.com/rankings/agencias-influencer-marketing-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de influencers mexico
+  = imagen reutilizada: agencias-investigacion-de-mercados-mexico-portada (id 9164)
+content/rankings/agencias-investigacion-de-mercados-mexico.md: post actualizada (publish) id=9165 https://www.publi20.com/rankings/agencias-investigacion-de-mercados-mexico/
+  SEO Rank Math: 200 palabra clave: agencia de investigacion de mercado
+  = imagen reutilizada: agencias-marketing-digital-mexico-portada-v2 (id 9399)
+content/rankings/agencias-marketing-digital-mexico.md: post actualizada (publish) id=9390 https://www.publi20.com/rankings/agencias-marketing-digital-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de marketing digital en mexico
+  = imagen reutilizada: agencias-performance-marketing-mexico-portada-v2 (id 10020)
+content/rankings/agencias-performance-marketing-mexico.md: post actualizada (publish) id=9605 https://www.publi20.com/rankings/agencias-performance-marketing-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de pauta digital mexico
+  = imagen reutilizada: agencias-relaciones-publicas-mexico-portada (id 9200)
+content/rankings/agencias-relaciones-publicas-mexico.md: post actualizada (publish) id=9201 https://www.publi20.com/rankings/agencias-relaciones-publicas-mexico/
+  SEO Rank Math: 200 palabra clave: agencia de rp
+  = imagen reutilizada: agencias-seo-mexico-portada (id 9514)
+content/rankings/agencias-seo-mexico.md: post actualizada (publish) id=9515 https://www.publi20.com/rankings/agencias-seo-mexico/
+  SEO Rank Math: 200 palabra clave: agencias seo mexico
+  = imagen reutilizada: agencias-trade-marketing-mexico-portada (id 10032)
+content/rankings/agencias-trade-marketing-mexico.md: post actualizada (publish) id=10033 https://www.publi20.com/rankings/agencias-trade-marketing-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de trade marketing mexico
+  = imagen reutilizada: casas-productoras-mexico-portada (id 9166)
+content/rankings/casas-productoras-mexico.md: post actualizada (publish) id=9167 https://www.publi20.com/rankings/casas-productoras-mexico/
+  SEO Rank Math: 200 palabra clave: casas productoras en mexico
+  = imagen reutilizada: empresas-publicidad-exterior-mexico-portada (id 9148)
+content/rankings/empresas-publicidad-exterior-mexico.md: post actualizada (publish) id=9149 https://www.publi20.com/rankings/empresas-publicidad-exterior-mexico/
+  SEO Rank Math: 200 palabra clave: publicidad exterior
+  = imagen reutilizada: estudios-diseno-branding-mexico-portada-v2 (id 9249)
+content/rankings/estudios-diseno-branding-mexico.md: post actualizada (publish) id=9203 https://www.publi20.com/rankings/estudios-diseno-branding-mexico/
+  SEO Rank Math: 200 palabra clave: diseño y publicidad
+  = imagen reutilizada: estudios-doblaje-locucion-mexico-portada (id 9236)
+content/rankings/estudios-doblaje-locucion-mexico.md: post actualizada (publish) id=9237 https://www.publi20.com/rankings/estudios-doblaje-locucion-mexico/
+  SEO Rank Math: 200 palabra clave: candiani dubbing studios
+  = imagen reutilizada: grupos-radiofonicos-mexico-portada (id 9204)
+content/rankings/grupos-radiofonicos-mexico.md: post actualizada (publish) id=9205 https://www.publi20.com/rankings/grupos-radiofonicos-mexico/
+  SEO Rank Math: 200 palabra clave: grupo acir
+  = imagen reutilizada: productoras-animacion-motion-graphics-mexico-portada (id 9544)
+content/rankings/productoras-animacion-motion-graphics-mexico.md: post actualizada (publish) id=9545 https://www.publi20.com/rankings/productoras-animacion-motion-graphics-mexico/
+  SEO Rank Math: 200 palabra clave: productoras de animacion en mexico
+  = imagen reutilizada: productoras-de-eventos-mexico-portada (id 9150)
+content/rankings/productoras-de-eventos-mexico.md: post actualizada (publish) id=9151 https://www.publi20.com/rankings/productoras-de-eventos-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de modelos
+  = imagen reutilizada: proveedores-pop-promocionales-mexico-portada (id 9168)
+content/rankings/proveedores-pop-promocionales-mexico.md: post actualizada (publish) id=9169 https://www.publi20.com/rankings/proveedores-pop-promocionales-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de promocionales
