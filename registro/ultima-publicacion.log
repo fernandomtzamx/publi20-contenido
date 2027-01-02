@@ -1,21 +1,15 @@
-fecha: 2027-01-02T15:05:30Z
-commit: b26d45601de1f75fd6f13179a07562a4ec132146
+fecha: 2027-01-02T15:05:47Z
+commit: 6c23f7fb1f122bf29686d9254b963d668997feba
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/53313637360
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/53314883621
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/noticias/palladium-holiday-moments-campana.md content/noticias/propositos-2027-mexicanos-finanzas-salud.md 
+Argumentos: content/paginas/noticias.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: BRAVO Dinner & Dance
-  = imagen reutilizada: palladium-holiday-moments-campana-portada (id 9534)
-content/noticias/palladium-holiday-moments-campana.md: post actualizada (publish) id=9535 https://www.publi20.com/noticias/palladium-holiday-moments-campana/
-  SEO Rank Math: 200 palabra clave: palladium holiday moments
-  = imagen reutilizada: propositos-2027-mexicanos-finanzas-salud-portada (id 10042)
-content/noticias/propositos-2027-mexicanos-finanzas-salud.md: post actualizada (publish) id=10043 https://www.publi20.com/noticias/propositos-2027-mexicanos-finanzas-salud/
-  SEO Rank Math: 200 palabra clave: propósitos 2027
+content/paginas/noticias.md: page actualizada (publish) id=9419 https://www.publi20.com/noticias/
