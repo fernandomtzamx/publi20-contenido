@@ -1,7 +1,7 @@
-fecha: 2027-01-02T15:04:53Z
+fecha: 2027-01-02T15:05:30Z
 commit: b26d45601de1f75fd6f13179a07562a4ec132146
 evento: push
-resultado: failure
+resultado: success
 run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/53313637360
 ---
 WP_URL: presente
@@ -10,11 +10,12 @@ WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
 Argumentos: content/noticias/palladium-holiday-moments-campana.md content/noticias/propositos-2027-mexicanos-finanzas-salud.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
-Aviso: /wp-json/ no devolvió JSON
-Aviso: el servidor respondió sin JSON; reintento en 30 s
-Aviso: el servidor respondió sin JSON; reintento en 60 s
-Aviso: el servidor respondió sin JSON; reintento en 90 s
-Aviso: el servidor respondió sin JSON; reintento en 120 s
-Aviso: el servidor respondió sin JSON; reintento en 150 s
-Aviso: el servidor respondió sin JSON; reintento en 150 s
-DIAGNÓSTICO: el servidor respondió 200 sin JSON (posible bloqueo o caché). server=openresty/1.31.1.1 | inicio: '<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="nfvjejcexUIzwspgwKXSXg==">\n      (function(){\n '
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + etiqueta creada: BRAVO Dinner & Dance
+  = imagen reutilizada: palladium-holiday-moments-campana-portada (id 9534)
+content/noticias/palladium-holiday-moments-campana.md: post actualizada (publish) id=9535 https://www.publi20.com/noticias/palladium-holiday-moments-campana/
+  SEO Rank Math: 200 palabra clave: palladium holiday moments
+  = imagen reutilizada: propositos-2027-mexicanos-finanzas-salud-portada (id 10042)
+content/noticias/propositos-2027-mexicanos-finanzas-salud.md: post actualizada (publish) id=10043 https://www.publi20.com/noticias/propositos-2027-mexicanos-finanzas-salud/
+  SEO Rank Math: 200 palabra clave: propósitos 2027
