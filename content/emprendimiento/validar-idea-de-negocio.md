@@ -20,6 +20,7 @@ Validar una idea de negocio es justo eso: cambiar opiniones gratuitas por señal
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - De cada 100 establecimientos que nacen en México, alrededor de 31 mueren antes de cumplir un año, según el [estudio de demografía de los negocios del INEGI](https://inegi.org.mx/contenidos/programas/dn/2021/doc/Nota_Demo_Negocios.pdf).
 - "No había mercado" fue la segunda causa de fracaso en 35% de los casos que analizó [CB Insights](https://cdn.shopify.com/s/files/1/1707/0685/files/CB-Insights_Top-Reasons-Startups-Fail.pdf).
 - Valida en este orden: el problema, a quién le duele, cuánto pagaría, si te compra antes de que exista y si te alcanzan los números.

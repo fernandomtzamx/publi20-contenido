@@ -18,6 +18,7 @@ La información proviene de un comunicado de Hostinger enviado a Publi2.0. Lo qu
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - 30 equipos de 17 espacios académicos de la UAEMéx (facultades, centros universitarios regionales e institutos) desarrollaron prototipos digitales en una jornada intensiva, en equipos de tres: un líder y dos estudiantes de posgrado.
 - La herramienta fue el Creador con IA de Hostinger, que genera sitios y apps web a partir de instrucciones en lenguaje natural, sin código.
 - Ganaron un clasificador de residuos, una app para enseñar la lengua matlatzinca y una cartilla digital de salud metabólica.

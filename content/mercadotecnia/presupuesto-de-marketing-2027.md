@@ -20,6 +20,7 @@ Así que aquí van las referencias públicas que sí existen, cómo usarlas y un
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Las empresas grandes de Norteamérica y Europa dedican a marketing en promedio [7.8% de sus ingresos en 2026](https://gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities), según Gartner. Es una vara, no una ley.
 - En México, 65.4% de la inversión publicitaria de 2025 ya fue digital, según el [Estudio Valor Total Media 2026](https://roastbrief.com.mx/2026/10/en-mexico-la-inversion-publicitaria-en-medios-crece-17-4-y-alcanza-191-mil-millones-de-pesos-en-2025-lo-que-representa-un-crecimiento-del-17-4/) de AVE, CIM e IAB México.
 - Reparte en cuatro bolsas: medios, producción, personas y herramientas, y una reserva para probar cosas nuevas.

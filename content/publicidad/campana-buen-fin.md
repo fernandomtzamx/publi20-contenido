@@ -20,6 +20,7 @@ Aquí va el plan que yo seguiría si hoy me entregaran una marca sin nada prepar
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - El Buen Fin 2026 es del viernes 13 al martes 17 de noviembre: cinco días, según el [sitio oficial del programa](https://www.elbuenfin.org/).
 - El registro de negocios es gratuito y cierra el 12 de noviembre. Sin registro, no puedes usar la marca ni el código QR oficial.
 - En 2025 las ventas llegaron a 219,200 millones de pesos y el comercio en línea puso 21% de ese total. La competencia es real.

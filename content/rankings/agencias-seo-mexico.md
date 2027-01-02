@@ -26,6 +26,7 @@ Aquí van once agencias que pudimos comprobar, separadas por tipo para que sepas
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - 11 agencias con sitio activo revisado en noviembre de 2026 y al menos una fuente pública independiente: especialistas en SEO, firmas internacionales con oficina en México, agencias digitales con área fuerte de SEO y agencias de marketing de contenidos.
 - Si tu sitio es una tienda en línea o tiene problemas técnicos, empieza por los especialistas (Octopus, Optimización Online, SEO Top Secret) o por las firmas con oficina en CDMX (Geotelecom, Redegal).
 - Si lo que te falta es contenido que posicione, mira Lexema, Mantra, Postedin y TEDA.

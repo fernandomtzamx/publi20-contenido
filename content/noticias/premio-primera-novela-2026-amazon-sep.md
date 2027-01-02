@@ -18,6 +18,7 @@ El Premio Primera Novela 2026 ya tiene ganador. Según un comunicado conjunto de
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Ganador: Yobaín Vázquez Bailón, "La Travestiada". Finalistas: Berenice Andrade Medina ("Nadie recuerda su propia muerte") y Yol Segura ("Vimos casas hundirse").
 - Premio de 250 mil pesos al ganador y 50 mil a cada finalista; jurado formado por Cristina Rivera Garza, Brenda Navarro y Guillermo Arriaga.
 - Sexta edición, dentro de la Estrategia Nacional de Lectura 2024 a 2030: 18 autores debutantes impulsados en seis años.

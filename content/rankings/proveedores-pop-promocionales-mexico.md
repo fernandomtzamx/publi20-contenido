@@ -25,6 +25,7 @@ Esta lista ordena a nueve proveedores verificados por tipo, para que sepas a qui
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 9 proveedores en tres grupos: mayoristas de promocionales, promocionales para empresas, e impresión, POP y comunicación visual.
 - Cada uno tiene sitio oficial y una segunda señal: membresía en [AMPPRO](https://amppro.com.mx/), presencia en [Expo Publicitas 2026](https://expopublicitas.com/directorio-expositores-2026/) o una fuente sectorial.
 - Ojo: varios mayoristas venden solo a distribuidores. Si eres marca, compras a través de uno.

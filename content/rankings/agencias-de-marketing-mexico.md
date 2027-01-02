@@ -23,6 +23,7 @@ La pregunta real no es cuál es la mejor agencia de comunicación en México. Es
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 12 agencias en tres grupos: integrales (360), consultoras de comunicación y relaciones públicas, y especialistas por industria o disciplina.
 - Una 360 te ahorra coordinación; un especialista te da profundidad. Casi nadie necesita las dos cosas al mismo tiempo en el mismo tema.
 - Cada dato tiene enlace: sitio oficial, premios publicados o prensa con fecha.

@@ -20,6 +20,7 @@ Silencio. Y ahí está el problema de casi toda pauta en revistas: no es que no 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Las revistas impresas en México crecieron 25.2% en inversión publicitaria durante 2025, según el [Estudio Valor Total Media](https://www.merca20.com/asi-crecio-la-publicidad-en-mexico-segun-la-7a-edicion-de-valor-total-media/) de AVE, CIM e IAB México. Los periódicos impresos cayeron 21.7%. No es el mismo negocio.
 - Las cabeceras especializadas que siguen activas: Merca2.0 e InformaBTL (del mismo grupo editorial), Neo, Roastbrief (digital, con membresía desde noviembre de 2026) y la sección de mercadotecnia de Expansión.
 - Un media kit sin auditoría ni metodología es un folleto. Pide la certificación de circulación y el perfil del lector con muestra y margen de error, que es lo mismo que exige la [Secretaría de Gobernación](https://dgmi.segob.gob.mx/es/DGMI/Tramites) para registrar un medio impreso.

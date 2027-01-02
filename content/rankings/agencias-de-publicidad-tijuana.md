@@ -26,6 +26,7 @@ Eso hicimos. Revisamos una treintena de nombres y nos quedamos con ocho que pudi
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Incluimos 8 agencias con sede comprobada en Baja California: 4 en Tijuana y 4 en Mexicali (una de ellas con oficina también en Tijuana), cada una con sitio activo y una segunda fuente pública.
 - Si vendes a empresas o a la industria maquiladora: Conversiones, miembro corporativo de Tijuana EDC. Si eres pyme tijuanense y quieres sitio, redes y pauta con precio publicado: Grupo Gurú.
 - En Mexicali, la más veterana es Flow Marketing Group (desde 2001, con oficina también en el Valle Imperial de California).

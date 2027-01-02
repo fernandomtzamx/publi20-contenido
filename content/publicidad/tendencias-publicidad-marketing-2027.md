@@ -20,6 +20,7 @@ Quedaron diez. Ninguna es futurología: todas tienen una cifra detrás y una fue
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - La publicidad global crecerá [8.5% en 2027](https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026), menos que el 11% de 2026, según WPP Media.
 - Los anuncios en búsqueda generativa pasarían de 9,800 a 22,900 millones de dólares en un año.
 - En México, retail media (+21.2%), televisión conectada (+33.8%) y publicidad exterior (+32.5%) crecieron más rápido que el mercado en 2025, según el [Estudio Valor Total Media 2026](https://marketing4ecommerce.mx/inversion-publicitaria-mexico-estudio-valor-total-media/).

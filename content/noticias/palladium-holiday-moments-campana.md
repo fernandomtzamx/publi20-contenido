@@ -18,6 +18,7 @@ Palladium Hotel Group respondió con Holiday Moments, una campaña de temporada 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Holiday Moments aplica en hoteles y categorías de habitación seleccionadas de Grand Palladium, TRS Hotels y Family Selection, con estancia mínima de cinco noches, para viajar del 1 al 31 de diciembre de 2026.
 - Las reservas se pueden hacer hasta el 30 de noviembre de 2026: a la ventana le queda una semana.
 - Incluye galletas de jengibre de bienvenida, chocolate o café con pan dulce diario en la habitación, desayuno americano en la suite y una foto digital en formato de postal navideña.

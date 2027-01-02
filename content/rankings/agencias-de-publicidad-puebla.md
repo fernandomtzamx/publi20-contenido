@@ -26,6 +26,7 @@ Eso hicimos. Revisamos más de treinta nombres y nos quedamos con diez que pudim
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Incluimos 10 agencias con sede comprobada en Puebla capital (Huexotitla, La Paz, Esmeralda), San Pedro y San Andrés Cholula y Lomas de Angelópolis, cada una con sitio activo y una segunda fuente pública.
 - Si buscas campaña completa, marca y producción en la capital: Birth Group, Comarka, Indalo, QRTL o Topping Creativo.
 - Si estás en Cholula o Angelópolis, o lo tuyo es pauta, sitios y prospectos: Azul Clarito, Meaning, MKTBOOM, Panter o Volátil.

@@ -25,6 +25,7 @@ Si estás en el norte o en el centro, quizá te sirvan más nuestros rankings ya
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Verificamos 7 agencias en 3 ciudades: Guadalajara (3), Mérida (2) y Puebla (2). Cada una tiene sitio activo y una segunda fuente pública.
 - En Nuevo Laredo, Torreón, Mazatlán, San Luis Potosí, Zacatecas y Chihuahua no logramos verificar al menos dos agencias, así que no publicamos esas secciones.
 - Si estás en Nuevo Laredo, la opción verificada más cercana es nuestro ranking de Monterrey.

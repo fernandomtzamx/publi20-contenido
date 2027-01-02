@@ -26,6 +26,7 @@ Eso hicimos. Revisamos más de veinticinco nombres y nos quedamos con ocho que p
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Incluimos 8 agencias con sede comprobada en la zona metropolitana de Guadalajara (Providencia, Vallarta Norte, Arcos Vallarta, Chapalita y Zapopan), cada una con sitio activo y una segunda fuente pública.
 - Si buscas campaña completa, marca y producción: CRD, nobabel, P de Aguinaga o Puntoasterisco.
 - Si lo tuyo es pauta, sitios y prospectos: Colateral, Merkategia, Pubsa o Vleeko.

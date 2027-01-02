@@ -24,6 +24,7 @@ Por eso este ranking parte de una señal que no se compra con un logo bonito: la
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Son 7 agencias de pauta digital con operación en México, todas en la lista Google Partner Premier 2026 que publicó Marketing4eCommerce.
 - Están en dos grupos: consultoras con matriz fuera de México y operación aquí, e independientes mexicanas especializadas en pauta.
 - Ninguna aparece en nuestros otros rankings: si buscas a Epa Digital, Lievant, Posición Uno o Pubsa, ya están en otras listas.

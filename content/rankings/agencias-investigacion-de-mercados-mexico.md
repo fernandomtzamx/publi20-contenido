@@ -23,6 +23,7 @@ Por eso armé esta lista por tipo de estudio, no por tamaño. Son agencias que o
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 13 agencias en tres grupos: paneles y datos de consumo, estudios cuantitativos y de opinión, y cualitativo y experiencia.
 - La fuente base es el directorio de asociados de la AMAI y su lista de empresas certificadas, más el sitio oficial de cada agencia.
 - Si buscas TNS, hoy es Kantar. Si buscas Ipsos Bimsa, hoy es Ipsos. Si buscas Kantar Worldpanel, hoy es Worldpanel by Numerator.

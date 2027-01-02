@@ -22,6 +22,7 @@ Esta guía junta lo que antes contamos en tres notas sueltas (la iniciativa AMDA
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - El mercado de autos nuevos crece: 1,432,798 unidades de enero a noviembre de 2026, 4.0% más que en 2025, según el INEGI. El seminuevo de agencia, en cambio, está casi plano.
 - AMDA Retail Digital es la apuesta de la AMDA para que el seminuevo se venda en la agencia, con crédito, historial del auto y oferta digital.
 - El comprador investiga en línea, escribe de noche y compara en marketplaces. Si tu inventario no está publicado y nadie responde rápido, no existes.

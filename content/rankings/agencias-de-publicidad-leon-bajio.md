@@ -26,6 +26,7 @@ Eso hicimos. Revisamos una veintena de nombres y nos quedamos con nueve que pudi
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Incluimos 9 agencias con sede comprobada: 5 en León y 4 en Irapuato, Celaya, Guanajuato capital y San Miguel de Allende, cada una con sitio activo y una segunda fuente pública.
 - Si vendes calzado, moda o cualquier producto en línea y marketplaces: LIEVANT. Si buscas sitio, pauta y redes para una pyme leonesa: DIGDAN, Marketing Digital CEO o Quimaira.
 - Fuera de León: Genicrea (Celaya), Intermedia Digital Studio (Irapuato, fuerte en producción), Invisible Colectivo (Guanajuato) y Elūvia Marketing (San Miguel, para turismo y bienes raíces).

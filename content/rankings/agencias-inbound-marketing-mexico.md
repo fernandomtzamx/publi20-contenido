@@ -23,6 +23,7 @@ Aquí no te voy a decir cuál es "la mejor". Te voy a decir cuáles existen de v
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 14 agencias con operación comprobable en México: 11 partners de HubSpot con perfil activo en su directorio oficial, 1 agencia de inbound agnóstica de plataforma y 2 agencias de marketing digital con oficina en CDMX y área de automatización.
 - El nivel de partner (Gold, Platinum, Diamond, Elite) mide ventas y retención de clientes en HubSpot, [según las reglas del propio programa](https://www.hubspot.com/partners/how-tiers-work?cid=482). No mide creatividad ni resultados de tu negocio.
 - Un retainer de inbound tiene sentido si vendes algo con ciclo de compra largo y puedes sostener contenido varios meses. Si necesitas ventas la semana que entra, no es tu herramienta.

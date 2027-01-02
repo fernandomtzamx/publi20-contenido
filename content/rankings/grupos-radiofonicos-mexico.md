@@ -23,6 +23,7 @@ Y el mapa se movió desde 2019: ventas de frecuencias y cambios de dueño. Aquí
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 10 grupos en tres bloques: cadenas con presencia nacional, grupos fuertes en el Valle de México y la radio pública (IMER).
 - Grupo Acir publica en su sitio 88.9 Noticias en 23 ciudades, Amor FM en 19, Match FM y Mix FM en 8 cada una y La Comadre con 10 emisoras.
 - Radiópolis (W Radio, Los 40, Ke Buena) tiene a Prisa como dueña del 50%, según el IFT citado por la prensa en 2022.

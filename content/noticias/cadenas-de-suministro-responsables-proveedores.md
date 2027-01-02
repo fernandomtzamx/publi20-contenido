@@ -18,6 +18,7 @@ Esa lista se está alargando. Ahora el cliente también quiere saber qué tan r�
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Koprimo afirma que en 2025 redujo 56% las inconformidades de sus clientes y llegó a 1.5 incidencias por cada mil facturas emitidas.
 - Su plantilla creció 27% frente a 2021, de acuerdo con el mismo comunicado.
 - El contexto: 61% de los inversionistas encuestados por PwC aumentaría su inversión en empresas que usan datos de sostenibilidad para ser más eficientes.

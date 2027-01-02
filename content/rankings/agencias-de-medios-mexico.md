@@ -23,6 +23,7 @@ Aquí tienes las agencias de medios que importan en México en octubre de 2026, 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Una agencia de medios (o central de medios) decide dónde, cuándo y cuánto pautar, y negocia la compra con televisoras, plataformas y exhibidores.
 - Seleccionamos 10 agencias en dos grupos: las de los grandes holdings y las centrales independientes.
 - GroupM hoy es WPP Media. UM e Initiative, antes de IPG Mediabrands, hoy viven dentro de Omnicom Media junto a OMD y PHD.

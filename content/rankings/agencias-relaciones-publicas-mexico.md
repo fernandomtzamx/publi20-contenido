@@ -23,6 +23,7 @@ Aquí tienes 11 agencias de relaciones públicas que operan en México en octubr
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 11 agencias en dos grupos: redes internacionales e independientes.
 - Si buscas Cohn & Wolfe, Burson-Marsteller, BCW o Hill & Knowlton: hoy todas viven en Burson, de WPP, junto con JeffreyGroup.
 - FleishmanHillard y Weber Shandwick hoy son de Omnicom, que compró a IPG en noviembre de 2025.

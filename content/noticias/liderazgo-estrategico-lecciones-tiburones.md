@@ -18,6 +18,7 @@ Gerardo del Villar, fotógrafo de grandes depredadores, propone mirar ese escena
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Gerardo del Villar sostiene que la claridad de propósito permite a las empresas convertir la incertidumbre en enfoque.
 - Lo plantea a partir de más de 20 años fotografiando tiburones y otros depredadores, según [Expansión](https://expansion.mx/carrera/2025/05/30/fotografo-de-depredadores-una-carrera-que-exige-mas-que-una-buena-camara).
 - El dato duro: en un estudio de Harvard Business Review Analytic Services con EY, 90% de los ejecutivos dijo que su empresa entiende la importancia del propósito, pero solo 46% lo usa para decidir.

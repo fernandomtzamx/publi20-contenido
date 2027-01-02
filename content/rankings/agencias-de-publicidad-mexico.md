@@ -23,6 +23,7 @@ Aquí tienes las agencias de publicidad que importan hoy en México, con el nomb
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 13 agencias en tres grupos: grandes redes internacionales, independientes y especialistas.
 - Todas tienen premios publicados por el organizador o prensa reciente que confirma que operan en 2026.
 - Si buscas JWT o Wunderman Thompson, hoy es VML. Si buscas Leo Burnett, hoy es Leo, dentro de Publicis Groupe.

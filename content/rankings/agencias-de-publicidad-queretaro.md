@@ -23,6 +23,7 @@ Eso es lo que hicimos. Revisamos más de veinte nombres y nos quedamos con ocho 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Incluimos 8 agencias con sede en la zona metropolitana de Querétaro (Santiago de Querétaro, Juriquilla, Jurica y Corregidora), cada una con sitio activo y una segunda fuente pública.
 - Si quieres espectaculares, parabuses o pauta en QroBus: AnunciarT o Metropoly.
 - Si buscas campaña, marca y producción audiovisual: 1089, Marketing Between Us o Muse Media.

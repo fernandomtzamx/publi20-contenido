@@ -24,6 +24,7 @@ Aquí tienes 11 agencias y plataformas que sí pudimos verificar: operación en 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Son 11 empresas en dos grupos: plataformas y redes internacionales con operación en México, e independientes mexicanas de influencers y comunicación.
 - Si quieres pagar por resultado (registros, ventas), mira primero las plataformas con modelo CPA; si quieres una campaña de marca con producción y creadores grandes, las independientes.
 - La guía de Profeco pide que la publicidad se identifique de forma visible con etiquetas como #Publicidad; no es obligatoria, pero el artículo 32 de la Ley Federal de Protección al Consumidor sí aplica.

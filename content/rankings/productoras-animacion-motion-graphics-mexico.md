@@ -26,6 +26,7 @@ Aquí van ocho estudios que pudimos comprobar uno por uno, separados por lo que 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - 8 estudios con sitio activo y al menos una fuente externa, en tres grupos: stop motion, animación de personajes y series, y motion graphics para marcas.
 - Si quieres una pieza artesanal en stop motion, mira Cinema Fantasma y El Taller del Chucho.
 - Si necesitas personajes 3D o 2D con calidad de serie, Exodo y Mighty, ambos en Guadalajara.

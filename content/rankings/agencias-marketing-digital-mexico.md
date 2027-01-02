@@ -24,6 +24,7 @@ Aquí tienes 11 agencias que sí pudimos verificar: sitio activo, oficina en Mé
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Son 11 agencias en tres grupos: unidades digitales de redes globales, independientes mexicanas de digital y contenido, y especialistas en pauta, performance y comercio electrónico.
 - Si tu problema es vender hoy con pauta medible, empieza por el tercer grupo; si es construir marca en redes y contenido, por el segundo; si tienes varios países y mucho presupuesto, por el primero.
 - Cada dato tiene enlace: sitio oficial, premios IAB Mixx o Effie, lista Google Partner Premier 2026 o prensa con fecha.

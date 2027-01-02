@@ -230,6 +230,14 @@ def youtube_embed(vid, caption=""):
             f'{url}\n</div>{cap}</figure>\n<!-- /wp:embed -->')
 
 
+_LISTA_PEGADA = re.compile(r"^(?!\s*(?:[-*]|\d+\.)\s)(?!\s*$)(?![|<])([^\n]+)\n(?=(?:- |1\. ))", re.M)
+
+
+def separa_listas(body):
+    """Python-Markdown exige una línea en blanco antes de una lista; sin ella, las viñetas salen como texto corrido."""
+    return _LISTA_PEGADA.sub(r"\1\n\n", body)
+
+
 def expand_videos(body):
     """Convierte cada línea [youtube URL_o_ID "pie de video"] en un marcador y devuelve los bloques."""
     blocks = []
@@ -258,7 +266,7 @@ def parse(path):
         html = body.strip()
     else:
         html = markdown.markdown(
-            body.strip(),
+            separa_listas(body).strip(),
             extensions=["tables", "fenced_code", "sane_lists", "toc", "attr_list", "md_in_html"],
             extension_configs={"toc": {"toc_depth": "2-3", "title": "Índice de contenidos"}},
         )

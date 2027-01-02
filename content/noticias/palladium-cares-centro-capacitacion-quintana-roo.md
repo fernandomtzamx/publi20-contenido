@@ -18,6 +18,7 @@ Palladium Hotel Group celebró el segundo aniversario del Centro Palladium Cares
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - El centro de Ciudad Mujeres alcanzó a más de 3,000 personas en su segundo año, con más de 15 cursos técnicos para el empleo y más de 20 talleres de autoempleo y emprendimiento.
 - Más de 500 personas recibieron formación técnica y más de 600 pasaron por programas de desarrollo humano y talleres de emprendimiento, según el comunicado.
 - Palladium Cares, el programa global de responsabilidad social del grupo, cumplió tres años y se organiza en cuatro pilares: Our Community, Our People, Our Planet y Our Company.

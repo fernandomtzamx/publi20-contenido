@@ -20,6 +20,7 @@ Así que hice el ejercicio que me hubiera gustado encontrar: juntar los rangos p
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - En digital tú pones el presupuesto: Google Ads [no tiene una tarifa fija](https://business.google.com/es/resources/articles/google-ads-cost/) y nunca te cobra más de 30.4 veces tu presupuesto diario promedio en un mes.
 - Un espectacular en México va de [6,500 a 150,000 pesos al mes](https://exterioriza.mx/blog/cuanto-cuesta-espectacular/) según la ciudad y la ubicación, y la renta no siempre incluye la impresión.
 - Un spot de radio local ronda [500 a 3,000 pesos por transmisión](https://www.masha.mx/blog-posts/cuanto-cuesta-la-publicidad-en-mexico-guia-de-precios-por-canal-en-2026-c630c); un spot de TV abierta, cientos de miles.

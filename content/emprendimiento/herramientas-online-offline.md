@@ -22,6 +22,7 @@ Aquí va el kit, etapa por etapa, con versión gratis y de pago, y con fuente pa
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - En México, 83.1% de la población usa internet, pero en zonas rurales la cifra baja a 68.5%, según el [INEGI](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/endutih/ENDUTIH_24_RR.pdf). Tu negocio va a operar en los dos mundos.
 - Los Censos Económicos 2024 dicen que 83.8% de las unidades económicas sigue cobrando en efectivo y solo 5.5% vende por internet. Lo offline no es nostalgia: es el mercado.
 - Etapa de idea: libreta, entrevistas en persona y Google Forms. Etapa de arranque: portal del SAT, WhatsApp Business y una terminal con comisión por venta de 3.5% (Mercado Pago) o 3.6% más IVA (Clip). Etapa de crecimiento: Google Workspace, Notion con modo sin conexión y una agencia cuando ya hay qué delegar.

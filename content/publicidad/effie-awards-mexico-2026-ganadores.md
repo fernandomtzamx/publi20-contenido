@@ -20,6 +20,7 @@ Esto fue lo que dejó la edición 2026 en México, con los ganadores verificados
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - 56 preseas: 11 oro, 15 plata y 30 bronce, entregadas en Quarry Studios, Ciudad de México.
 - Gran Effie: "Tu yo del futuro", de Profuturo con TERAN\TBWA y Havas Group México, en la categoría Éxito Sostenido.
 - Agencia del año: GUT Mexico City. Anunciante del año: HEINEKEN México.

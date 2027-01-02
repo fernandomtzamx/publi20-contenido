@@ -18,6 +18,7 @@ Mondrian Mexico City Condesa acaba de sumar tres salones nuevos a su oferta de r
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Benlliure son tres salones de 69, 73 y 111 m² que funcionan por separado o combinados en un solo espacio de unos 252 m², según el comunicado.
 - Complementan a Distrito Mondrian, el salón del noveno piso de unos 440 m² que el hotel abrió en octubre de 2025.
 - El nombre homenajea a José Luis Benlliure Galán, arquitecto del conjunto de los años sesenta donde hoy está el hotel.

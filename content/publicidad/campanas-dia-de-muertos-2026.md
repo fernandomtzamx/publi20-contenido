@@ -20,6 +20,7 @@ Aquí va lo que vi en esta temporada, con las fuentes de cada dato, y un filtro 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Las tres campañas más comentadas de 2026 (Victoria, Air Wick y Converse) tienen algo en común: eligieron un solo elemento de la tradición (el colibrí, el aroma, la memoria familiar) y construyeron la historia alrededor de él.
 - Victoria hizo su primer corto en stop motion artesanal: 2,352 cuadros, 125 horas de trabajo y 4,013 flores de cempasúchil hechas a mano, con Wieden+Kennedy México.
 - Air Wick, una marca de aromatizantes, logró el comercial más viral de la temporada porque el producto sí tiene que ver con la tradición: el olor a cempasúchil y a pan de muerto.

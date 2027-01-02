@@ -23,6 +23,7 @@ Aquí tienes un mapa más corto. Agencias BTL y de promotoría que operan en Mé
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - Seleccionamos 11 agencias en tres grupos: promotoría y promociones en punto de venta, activaciones BTL y experiencias de marca a gran escala.
 - Si lo tuyo es tener personas en tienda todos los días, empieza por el primer grupo. Si es un lanzamiento o un evento, ve a los otros dos.
 - En la cotización pide costo por promotor, supervisión, reportes de sell out y quién es el patrón de esa gente.
