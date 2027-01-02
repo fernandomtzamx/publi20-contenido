@@ -16,7 +16,7 @@ Cada viernes publicamos una noticia del sector: un lanzamiento, una campaña, un
 
 Recibimos comunicados de prensa de empresas y agencias todos los días. No publicamos todos, ni los publicamos como llegan.
 
-- **Reescribimos.** Cada noticia se redacta desde cero: qué se anunció, por qué importa a quien hace publicidad o negocios en México y qué contexto hace falta para entenderla. Siempre se indica que la información proviene de un comunicado de la empresa.
+- **Reescribimos.** Cada noticia se redacta desde cero: qué se anunció, por qué importa a quien hace publicidad o negocios en México y qué contexto hace falta para entenderla. Cada dato se atribuye a la empresa o institución que lo genera.
 - **Verificamos.** Las cifras llevan su fuente. Si un dato no se puede comprobar en el comunicado o en una fuente pública, no se publica.
 - **Elegimos por utilidad, no por tamaño de marca.** Preferimos un anuncio con datos nuevos sobre un sector a un lanzamiento sin información.
 - **Nadie paga por aparecer.** Ni en las noticias ni en nuestros [rankings de proveedores](/categoria/rankings/).
