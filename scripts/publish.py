@@ -23,6 +23,7 @@ Frontmatter soportado:
 Si ya existe una entrada o página con el mismo slug, se actualiza en lugar de duplicarse.
 """
 import argparse
+import html as _html
 import base64
 import datetime
 import os
@@ -126,14 +127,21 @@ class WP:
             return self._term_cache[key]
         params = {"slug": value} if by == "slug" else {"search": value}
         found = [t for t in self.req("GET", taxonomy, params=params)
-                 if (t["slug"] == value if by == "slug" else t["name"].lower() == value.lower())]
+                 if (t["slug"] == value if by == "slug" else _html.unescape(t["name"]).lower() == value.lower())]
         if found:
             tid = found[0]["id"]
         else:
             payload = {"name": value.replace("-", " ").capitalize() if by == "slug" else value}
             if by == "slug":
                 payload["slug"] = value
-            tid = self.req("POST", taxonomy, json=payload)["id"]
+            try:
+                tid = self.req("POST", taxonomy, json=payload)["id"]
+            except RuntimeError as e:
+                # El término ya existe (p. ej. nombres con "&"): WordPress devuelve su id en el error.
+                ya = re.search(r'"term_exists".*?"term_id":(\d+)', str(e))
+                if not ya:
+                    raise
+                tid = int(ya.group(1))
             label = {"categories": "categoría", "tags": "etiqueta"}.get(taxonomy, taxonomy)
             print(f"  + {label} creada: {value}")
         self._term_cache[key] = tid

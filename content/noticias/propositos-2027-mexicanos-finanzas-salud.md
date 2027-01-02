@@ -20,6 +20,7 @@ Si haces publicidad, vendes algo o diriges una marca, esa lista es tu brief del 
 
 <div class="p20-tldr" markdown="1">
 **Si solo tienes 30 segundos:**
+
 - El 41% de los encuestados por Research Land quiere mejorar sus finanzas en 2027 y el 31% cuidar su salud física y mental.
 - La inseguridad (48%) y el aumento de precios (40%) fueron las principales preocupaciones de 2026.
 - El contexto lo confirma: la inflación anual llegó a 4.68% en la primera quincena de diciembre de 2026, según datos del INEGI reportados por [La Razón](https://www.razon.com.mx/negocios/2026/12/23/inflacion-en-mexico-llega-a-468-anual-en-la-primera-quincena-de-diciembre-inegi/).

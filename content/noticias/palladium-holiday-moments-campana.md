@@ -69,3 +69,4 @@ No hay precios ni porcentaje de diferencia frente a la tarifa regular, así que 
 ## Qué hacer con esto mañana
 
 Si tu marca tiene temporada alta, haz el ejercicio: escribe tres extras que cuesten poco y que el cliente valore mucho, ponles un nombre de campaña y una fecha límite clara. Si eres agencia, guarda este caso como ejemplo de oferta sin descuento. Y si quieres ver qué agencias hacen este tipo de trabajo en México, revisa nuestro [ranking de agencias de marketing digital](/agencias-marketing-digital-mexico/). Cómo elegimos los comunicados que publicamos está en nuestra [sección de noticias](/noticias/).
+
