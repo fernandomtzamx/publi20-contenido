@@ -28,7 +28,7 @@ En México muchas agencias dicen hacerlo, y la palabra abarca desde una red de p
 - Son 9 agencias en dos grupos: ejecución y promotoría en punto de venta, y shopper y retail marketing.
 - Si tu problema es que el producto no está, está mal puesto o nadie lo resurte, empieza por el primer grupo. Si está bien puesto y no se vende, por el segundo.
 - Antes de cotizar, define una cadena, una región y un indicador: sell out, agotados o cumplimiento de exhibición.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -41,7 +41,7 @@ Dos advertencias. Los perfiles de InformaBTL se publican como colaboración espe
 
 Para no repetirnos, dejamos fuera a las que ya están en nuestro ranking de [agencias BTL y de promotoría](/agencias-btl-promotoria-mexico/), como Promotwist, Future Group y Player Group, que también trabajan el punto de venta. Si lo que te falta es el exhibidor y no la gente, ve al de [proveedores de POP y promocionales](/proveedores-pop-promocionales-mexico/).
 
-La fecha de corte es **enero de 2027**. Nadie pagó por aparecer y **el orden dentro de cada grupo es alfabético; no es una calificación**.
+La fecha de corte es **enero de 2027**. **El orden dentro de cada grupo es alfabético; no es una calificación**.
 
 ## Ejecución y promotoría en punto de venta
 

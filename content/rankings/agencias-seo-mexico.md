@@ -30,7 +30,7 @@ Aquí van once agencias que pudimos comprobar, separadas por tipo para que sepas
 - 11 agencias con sitio activo revisado en noviembre de 2026 y al menos una fuente pública independiente: especialistas en SEO, firmas internacionales con oficina en México, agencias digitales con área fuerte de SEO y agencias de marketing de contenidos.
 - Si tu sitio es una tienda en línea o tiene problemas técnicos, empieza por los especialistas (Octopus, Optimización Online, SEO Top Secret) o por las firmas con oficina en CDMX (Geotelecom, Redegal).
 - Si lo que te falta es contenido que posicione, mira Lexema, Mantra, Postedin y TEDA.
-- Señal de alerta número uno: cualquier garantía de posición. Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético.
+- Señal de alerta número uno: cualquier garantía de posición. El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -49,7 +49,7 @@ Se quedaron fuera varias candidatas conocidas. Una agencia SEO de la Ciudad de M
 
 Un detalle útil: en octubre de 2026 se entregaron en la Ciudad de México los [SEOawards](https://latamseoawards.com/), que organiza Punto Rojo durante el SEOday. Premian a las marcas (BBVA, Clip, Coppel, IKEA y Volaris, entre otras), no a las agencias, así que no los usamos como filtro. Sí son una buena pista de qué marcas invierten en serio en búsqueda orgánica.
 
-Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Cuando el dato es una afirmación de la propia agencia, lo decimos. Si no tenía fuente, no lo escribimos. Fecha de corte: **noviembre de 2026**. Nadie pagó por aparecer, y el orden dentro de cada grupo es alfabético; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Cuando el dato es una afirmación de la propia agencia, lo decimos. Si no tenía fuente, no lo escribimos. Fecha de corte: **noviembre de 2026**. El orden dentro de cada grupo es alfabético; no es una calificación.
 
 ¿Eres una de estas agencias y algo cambió? ¿O crees que deberías estar? Escríbenos con la fuente y lo revisamos.
 

@@ -27,7 +27,7 @@ Aquí tienes un mapa más corto. Agencias BTL y de promotoría que operan en Mé
 - Seleccionamos 11 agencias en tres grupos: promotoría y promociones en punto de venta, activaciones BTL y experiencias de marca a gran escala.
 - Si lo tuyo es tener personas en tienda todos los días, empieza por el primer grupo. Si es un lanzamiento o un evento, ve a los otros dos.
 - En la cotización pide costo por promotor, supervisión, reportes de sell out y quién es el patrón de esa gente.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -38,7 +38,7 @@ Partimos de lo que la gente teclea cuando llega a Publi2.0: "agencia de promotor
 
 Los criterios: que tenga sitio oficial activo, que abrimos para esta nota, y al menos una fuente de terceros que confirme que existe y qué hace. La fuente principal fue el especial [Superagencies 2026 de InformaBTL](https://www.informabtl.com/superagencies/), el medio de referencia del marketing BTL en México. Ojo: en esos perfiles, las cifras de colaboradores y clientes son las que declara cada agencia, así que las citamos como tales. También usamos notas de InformaBTL y de Expansión.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
+La fecha de corte es **octubre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
 
 ## Promotoría y promociones en punto de venta
 

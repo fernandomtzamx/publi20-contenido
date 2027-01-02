@@ -27,7 +27,7 @@ Eso es lo único que te prometemos en este ranking. Es corto a propósito: prefe
 - Incluimos 5 agencias con sede en el área metropolitana de Monterrey (Monterrey y San Pedro Garza García), cada una con sitio activo y una segunda fuente pública.
 - Si buscas creatividad y marca: Ad Factory, Brands&People o Trespuntos.
 - Si buscas pauta digital y performance: Posición Uno o Werko.
-- Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -42,7 +42,7 @@ Partimos de los directorios públicos con fichas por ciudad ([Clutch](https://cl
 
 Dejamos fuera a varias agencias conocidas que tienen oficina en Monterrey pero cuya sede registrada está en otra ciudad. No es castigo: este ranking es de agencias de aquí.
 
-Los datos de cada agencia vienen de su sitio o de las fichas que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **octubre de 2026**. Nadie pagó por aparecer, y el orden dentro de cada grupo es alfabético; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fichas que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **octubre de 2026**. El orden dentro de cada grupo es alfabético; no es una calificación.
 
 ¿Eres una de estas agencias y algo cambió? ¿O crees que deberías estar? Escríbenos con la fuente y lo revisamos.
 

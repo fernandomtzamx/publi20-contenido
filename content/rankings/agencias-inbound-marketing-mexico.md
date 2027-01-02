@@ -27,7 +27,7 @@ Aquí no te voy a decir cuál es "la mejor". Te voy a decir cuáles existen de v
 - Seleccionamos 14 agencias con operación comprobable en México: 11 partners de HubSpot con perfil activo en su directorio oficial, 1 agencia de inbound agnóstica de plataforma y 2 agencias de marketing digital con oficina en CDMX y área de automatización.
 - El nivel de partner (Gold, Platinum, Diamond, Elite) mide ventas y retención de clientes en HubSpot, [según las reglas del propio programa](https://www.hubspot.com/partners/how-tiers-work?cid=482). No mide creatividad ni resultados de tu negocio.
 - Un retainer de inbound tiene sentido si vendes algo con ciclo de compra largo y puedes sostener contenido varios meses. Si necesitas ventas la semana que entra, no es tu herramienta.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -40,7 +40,7 @@ Para el nivel de partner usamos el [directorio oficial de Solutions Partners de 
 
 La fecha de corte es **octubre de 2026**. Los niveles de HubSpot cambian: un partner puede subir cada mes y se revisa a la baja dos veces al año, [según HubSpot](https://www.hubspot.com/partners/how-tiers-work?cid=482). Antes de firmar, revisa el perfil vigente.
 
-Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
+Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
 
 ## Partners Elite de HubSpot con operación en México
 

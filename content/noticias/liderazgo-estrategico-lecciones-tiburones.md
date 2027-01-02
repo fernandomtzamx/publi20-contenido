@@ -91,4 +91,4 @@ Y el dato de Harvard Business Review que cita es útil, pero no es reciente ni e
 
 Escribe en una línea para qué existe tu empresa o tu área. Luego revisa las tres decisiones más grandes que tomaste este trimestre y pregúntate si esa línea influyó en alguna. Si la respuesta es no, ya sabes por dónde empezar 2027.
 
-Y si estás buscando proveedores que compartan tu rumbo, en nuestro [ranking de agencias de publicidad en México](/agencias-de-publicidad-mexico/) encontrarás agencias evaluadas con metodología pública, donde nadie paga por aparecer. En la [sección de noticias](/noticias/) explicamos cómo elegimos los comunicados que publicamos.
+Y si estás buscando proveedores que compartan tu rumbo, en nuestro [ranking de agencias de publicidad en México](/agencias-de-publicidad-mexico/) encontrarás agencias evaluadas con metodología pública. En la [sección de noticias](/noticias/) explicamos cómo elegimos los comunicados que publicamos.

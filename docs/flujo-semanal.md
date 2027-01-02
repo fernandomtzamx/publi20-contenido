@@ -23,7 +23,7 @@ Este documento describe lo que hace la tarea programada "Publi2.0: publicación 
 
 ### Ranking (lunes)
 
-Sigue `docs/rankings-instrucciones.md` al pie de la letra: entre 8 y 15 empresas verificables (5 a 10 en rankings locales), agrupadas por tipo y en orden alfabético dentro de cada grupo, metodología pública, fecha de corte del mes en curso, nadie paga por aparecer. Portada con `python3 scripts/cover.py --out images/SLUG-portada.png --kicker "RANKING 2027" --title "..." --stat N --stat-label "empresas verificadas"`.
+Sigue `docs/rankings-instrucciones.md` al pie de la letra: entre 8 y 15 empresas verificables (5 a 10 en rankings locales), agrupadas por tipo y en orden alfabético dentro de cada grupo, metodología pública, fecha de corte del mes en curso; nunca escribas que nadie paga por aparecer. Portada con `python3 scripts/cover.py --out images/SLUG-portada.png --kicker "RANKING 2027" --title "..." --stat N --stat-label "empresas verificadas"`.
 
 Si la entrada del calendario dice **ACTUALIZACIÓN**, reescribe el archivo existente conservando el slug: nueva fecha de corte, premios y cambios del último año, título con el año nuevo, y cambia el nombre de la portada (`-portada-2027.png`).
 

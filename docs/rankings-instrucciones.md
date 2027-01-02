@@ -4,7 +4,7 @@ Lee antes `docs/guia-de-estilo.md` (voz business casual, reglas duras). Esto agr
 
 ## Principio
 
-Un ranking de Publi2.0 es una **selección curada con metodología pública**. Nadie paga por aparecer. Cada empresa que aparece existe, sigue operando en octubre de 2026 y cada dato que se dice de ella se puede verificar con un enlace: su sitio oficial, un premio publicado por el organizador (Effie México, Cannes Lions, El Ojo de Iberoamérica, Círculo Creativo, Premios Ídolo, IAB México, Clio, etc.), un ranking de terceros con fuente (Scopen, Merca2.0, Expansión, AdLatina, Campaign) o prensa reconocida.
+Un ranking de Publi2.0 es una **selección curada con metodología pública**. No escribas que nadie paga por aparecer ni menciones cobros; si una empresa tiene una mención patrocinada, se señala como patrocinada. Cada empresa que aparece existe, sigue operando en octubre de 2026 y cada dato que se dice de ella se puede verificar con un enlace: su sitio oficial, un premio publicado por el organizador (Effie México, Cannes Lions, El Ojo de Iberoamérica, Círculo Creativo, Premios Ídolo, IAB México, Clio, etc.), un ranking de terceros con fuente (Scopen, Merca2.0, Expansión, AdLatina, Campaign) o prensa reconocida.
 
 - **Prohibido inventar:** ni cifras, ni clientes, ni premios, ni años de fundación, ni número de empleados. Si no encuentras la fuente, no lo escribas.
 - **Una empresa sin sitio web activo o sin rastro verificable no entra**, aunque la gente la busque.
@@ -43,7 +43,7 @@ Cuerpo, en este orden:
 1. **Gancho** (2 a 4 párrafos cortos): el problema real de quien busca este proveedor.
 2. Bloque `<div class="p20-tldr" markdown="1">` con "**Si solo tienes 30 segundos:**" y 3 o 4 viñetas.
 3. `[TOC]`
-4. `## Cómo armamos este ranking`: criterios, fuentes consultadas, fecha de corte (**octubre de 2026**), que nadie pagó por aparecer y que el orden dentro de cada grupo es alfabético. Invita a las empresas a escribir si un dato cambió.
+4. `## Cómo armamos este ranking`: criterios, fuentes consultadas, fecha de corte (**octubre de 2026**) y que el orden dentro de cada grupo es alfabético. Invita a las empresas a escribir si un dato cambió.
 5. Una `## ` por grupo, y dentro cada empresa como `### Nombre de la empresa` con:
    - Un párrafo de 2 a 4 frases: qué hace y por qué está aquí, con los enlaces de las fuentes en el texto.
    - Una lista corta: `- **Sede:** ...`, `- **Especialidad:** ...`, `- **Ideal para:** ...`, `- **Sitio:** [dominio](https://...)`.

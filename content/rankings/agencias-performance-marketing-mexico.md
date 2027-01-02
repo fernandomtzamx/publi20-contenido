@@ -28,7 +28,7 @@ Por eso este ranking parte de una señal que no se compra con un logo bonito: la
 - Son 7 agencias de pauta digital con operación en México, todas en la lista Google Partner Premier 2026 que publicó Marketing4eCommerce.
 - Están en dos grupos: consultoras con matriz fuera de México y operación aquí, e independientes mexicanas especializadas en pauta.
 - Ninguna aparece en nuestros otros rankings: si buscas a Epa Digital, Lievant, Posición Uno o Pubsa, ya están en otras listas.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -43,7 +43,7 @@ Los criterios para entrar: estar en la lista Premier 2026, tener sitio activo, u
 
 Para no repetirnos, dejamos fuera a las agencias Premier que ya están en nuestros rankings de [agencias de marketing digital](/agencias-marketing-digital-mexico/), [agencias SEO](/agencias-seo-mexico/), [agencias de inbound marketing](/agencias-inbound-marketing-mexico/), [agencias de influencer marketing](/agencias-influencer-marketing-mexico/) y [agencias de publicidad en CDMX](/agencias-de-publicidad-cdmx/). Si buscas a Epa Digital, Lievant, Netcommerce, Posición Uno, Convertia, Elogia, t2ó o Pubsa, están ahí.
 
-La fecha de corte es **diciembre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente y lo revisamos.
+La fecha de corte es **diciembre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente y lo revisamos.
 
 ## Consultoras con matriz fuera de México y equipo aquí
 

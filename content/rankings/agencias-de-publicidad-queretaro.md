@@ -27,7 +27,7 @@ Eso es lo que hicimos. Revisamos más de veinte nombres y nos quedamos con ocho 
 - Incluimos 8 agencias con sede en la zona metropolitana de Querétaro (Santiago de Querétaro, Juriquilla, Jurica y Corregidora), cada una con sitio activo y una segunda fuente pública.
 - Si quieres espectaculares, parabuses o pauta en QroBus: AnunciarT o Metropoly.
 - Si buscas campaña, marca y producción audiovisual: 1089, Marketing Between Us o Muse Media.
-- Si lo tuyo es generar prospectos con pauta y SEO: CE Digital, Genotipo o Tandem Digital. Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético.
+- Si lo tuyo es generar prospectos con pauta y SEO: CE Digital, Genotipo o Tandem Digital. El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -42,7 +42,7 @@ Usamos el mismo método que en nuestro [ranking nacional de agencias de publicid
 
 Varias candidatas se quedaron fuera. Algunas tienen sede registrada en otra ciudad aunque atiendan Querétaro. Otras no tenían sitio que pudiéramos abrir, y una aparecía con premios en un directorio pero sin sitio oficial que los respaldara. No es castigo: es que no pudimos comprobarlas.
 
-Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **octubre de 2026**. Nadie pagó por aparecer, y el orden dentro de cada grupo es alfabético; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **octubre de 2026**. El orden dentro de cada grupo es alfabético; no es una calificación.
 
 ¿Eres una de estas agencias y algo cambió? ¿O crees que deberías estar? Escríbenos con la fuente y lo revisamos.
 

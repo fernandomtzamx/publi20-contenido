@@ -27,7 +27,7 @@ Aquí tienes las agencias de publicidad que importan hoy en México, con el nomb
 - Seleccionamos 13 agencias en tres grupos: grandes redes internacionales, independientes y especialistas.
 - Todas tienen premios publicados por el organizador o prensa reciente que confirma que operan en 2026.
 - Si buscas JWT o Wunderman Thompson, hoy es VML. Si buscas Leo Burnett, hoy es Leo, dentro de Publicis Groupe.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -38,7 +38,7 @@ Partimos de lo que la gente busca cuando llega a Publi2.0: "agencia de publicida
 
 Los criterios: que opere en México en 2026, que tenga trabajo reconocido por un premio de la industria o cobertura de prensa con fecha, y que el dato se pueda revisar con un enlace. Consultamos la [lista de ganadores de Effie México 2025 publicada por Merca2.0](https://www.merca20.com/lista-completa-de-los-ganadores-de-los-effie-awards-mexico-2025/), el [recuento de leones mexicanos en Cannes Lions 2026 de InformaBTL](https://www.informabtl.com/mexico-29-leones-cannes-lions-2026-ganadores-grand-prix-for-good/), la cobertura del Círculo de Oro en Insider Latam, perfiles de LBB y AdForum, y notas de Expansión y Merca2.0.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
+La fecha de corte es **octubre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
 
 ## Grandes redes internacionales
 

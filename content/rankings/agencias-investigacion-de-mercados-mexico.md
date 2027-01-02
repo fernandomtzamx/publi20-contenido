@@ -27,7 +27,7 @@ Por eso armé esta lista por tipo de estudio, no por tamaño. Son agencias que o
 - Seleccionamos 13 agencias en tres grupos: paneles y datos de consumo, estudios cuantitativos y de opinión, y cualitativo y experiencia.
 - La fuente base es el directorio de asociados de la AMAI y su lista de empresas certificadas, más el sitio oficial de cada agencia.
 - Si buscas TNS, hoy es Kantar. Si buscas Ipsos Bimsa, hoy es Ipsos. Si buscas Kantar Worldpanel, hoy es Worldpanel by Numerator.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -38,7 +38,7 @@ Partimos de lo que la gente busca cuando llega a Publi2.0: "agencia de investiga
 
 Los criterios: que opere en México en 2026, que tenga un sitio oficial que pudimos abrir y revisar, y que haya una segunda fuente verificable. La principal fue la AMAI, la asociación del gremio de inteligencia de mercado en México: su [directorio de asociados](https://amai.org/Asociados_AMAI.php) y su [lista de asociados certificados](https://amai.org/Asociados_AMAI_Certificados.php), que muestra quién tiene ESIMM (el estándar de servicio de la AMAI), ISO 9001 o ISO 20252, la norma internacional para investigación de mercados. Completamos con comunicados de las propias empresas y el directorio GreenBook.
 
-No incluimos facturación ni empleados: ninguna fuente pública los confirma. La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
+No incluimos facturación ni empleados: ninguna fuente pública los confirma. La fecha de corte es **octubre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
 
 ## Paneles y datos de consumo
 

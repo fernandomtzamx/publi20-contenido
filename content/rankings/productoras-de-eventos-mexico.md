@@ -42,7 +42,7 @@ Para entrar, cada proveedor necesitó un sitio oficial activo o una ficha en el 
 
 Cada dato sale del sitio de la empresa, de su ficha en AMPROFEC o de la fuente enlazada. La fecha de corte es **octubre de 2026**.
 
-Nadie pagó por aparecer. Agrupamos por tipo de servicio y, dentro de cada grupo, el orden es alfabético: no es una calificación.
+Agrupamos por tipo de servicio y, dentro de cada grupo, el orden es alfabético: no es una calificación.
 
 No nombramos a modelos en lo individual: hablamos de agencias, que son con quienes firmas.
 

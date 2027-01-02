@@ -143,4 +143,4 @@ Depende del público. En 2025 las revistas impresas crecieron 25.2% en inversió
 
 Saca el último media kit que te mandaron. Busca tres cosas: quién certificó la circulación, de cuándo es el perfil del lector y qué porcentaje de esos lectores es tu cliente. Si encuentras las tres respuestas, tienes una pauta que puedes defender. Si no encuentras ninguna, ya sabes cuál es el primer correo que vas a escribir.
 
-Y si decides que lo tuyo es salir en la revista en lugar de pagar por ella, revisa nuestro ranking de [agencias de relaciones públicas en México](/agencias-relaciones-publicas-mexico/): nadie paga por aparecer ahí, y eso ya te dice cómo trabajamos.
+Y si decides que lo tuyo es salir en la revista en lugar de pagar por ella, revisa nuestro ranking de [agencias de relaciones públicas en México](/agencias-relaciones-publicas-mexico/), con metodología pública y una fuente para cada dato.

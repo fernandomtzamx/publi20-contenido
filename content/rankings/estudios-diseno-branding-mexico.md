@@ -27,7 +27,7 @@ Así que hicimos lo aburrido: revisar estudio por estudio, abrir su sitio, busca
 - Nueve estudios mexicanos de diseño y branding, en cuatro grupos: identidad, empaque y marca de producto, editorial y espacios, y animación.
 - Anagrama ganó un Dieline Award en 2019 por el empaque del agua Maka, según Crehana; Futura nació en Monterrey en 2008 y hoy trabaja desde la Condesa.
 - Monterrey domina la lista (Brands&People, Cadena + Asociados, Monumento y Parámetro nacieron ahí); Guadalajara aporta a Estudio Albino.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -40,7 +40,7 @@ Consultamos Communication Arts, AIGA Eye on Design, Monocle, Surface, It's Nice 
 
 Fuimos estrictos y eso dejó fuera a estudios que la gente busca pero que no pudimos verificar (te contamos cuáles en las preguntas frecuentes). Preferimos una lista corta y cierta a una larga y adornada.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos estudios, o uno que debería estar, y un dato cambió, escríbenos con la fuente.
+La fecha de corte es **octubre de 2026**. **El orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos estudios, o uno que debería estar, y un dato cambió, escríbenos con la fuente.
 
 ## Estudios de identidad y branding
 

@@ -17,7 +17,7 @@ autor:
     description: |-
       Fernando Arturo Martínez Aguilar es emprendedor digital, experto en inbound marketing y editor de Publi2.0, el medio sobre publicidad, mercadotecnia, negocios y emprendimiento en México.
 
-      Trabaja en el cruce entre tecnología, inteligencia artificial y marketing: cómo atraer clientes con contenido útil, automatizar con criterio humano y usar la IA para crear, medir y vender mejor. En Publi2.0 escribe análisis, guías y rankings con una regla que no se negocia: cada dato lleva su fuente y nadie paga por aparecer.
+      Trabaja en el cruce entre tecnología, inteligencia artificial y marketing: cómo atraer clientes con contenido útil, automatizar con criterio humano y usar la IA para crear, medir y vender mejor. En Publi2.0 escribe análisis, guías y rankings con una regla que no se negocia: cada dato lleva su fuente.
 
       Contacto editorial: contacto@publi20.com.
 
@@ -41,7 +41,7 @@ categorias:
   - {slug: liderazgo, name: Liderazgo, parent: emprendimiento}
   - {slug: pymes, name: Pymes, parent: emprendimiento}
   - {slug: ventas, name: Ventas, parent: emprendimiento}
-  - {slug: rankings, name: Rankings, description: "Rankings con metodología pública. Nadie paga por aparecer."}
+  - {slug: rankings, name: Rankings, description: "Rankings con metodología pública y una fuente para cada dato."}
   - {slug: noticias, name: Noticias, description: "Lo que pasó en publicidad, marketing y negocios, cada semana."}
 
 # Portadas generadas con Gemini (todas las notas excepto rankings, que usan scripts/cover.py).

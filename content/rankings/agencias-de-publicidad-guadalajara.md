@@ -30,7 +30,7 @@ Eso hicimos. Revisamos más de veinticinco nombres y nos quedamos con ocho que p
 - Incluimos 8 agencias con sede comprobada en la zona metropolitana de Guadalajara (Providencia, Vallarta Norte, Arcos Vallarta, Chapalita y Zapopan), cada una con sitio activo y una segunda fuente pública.
 - Si buscas campaña completa, marca y producción: CRD, nobabel, P de Aguinaga o Puntoasterisco.
 - Si lo tuyo es pauta, sitios y prospectos: Colateral, Merkategia, Pubsa o Vleeko.
-- Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético. Fecha de corte: octubre de 2026.
+- El orden dentro de cada grupo es alfabético. Fecha de corte: octubre de 2026.
 </div>
 
 [TOC]
@@ -45,7 +45,7 @@ Usamos el mismo método que en nuestro [ranking nacional de agencias de publicid
 
 Se quedaron fuera varias candidatas conocidas. Dos agencias grandes que aparecen en la lista de Marketing4eCommerce declaran en su propio sitio que su sede está en la Ciudad de México y Guadalajara es una oficina más, así que las dejamos para el ranking nacional. Una agencia de Zapopan no entró porque su sitio bloquea la lectura automática y las únicas fuentes que encontramos eran fichas patrocinadas. Y a dos agencias con historia en la ciudad no les encontramos sitio oficial que pudiéramos abrir. No es castigo: es que no pudimos comprobarlas.
 
-Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Cuando la fuente es una ficha patrocinada o un artículo de colaboración, lo decimos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **octubre de 2026**. Nadie pagó por aparecer, y el orden dentro de cada grupo es alfabético; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Cuando la fuente es una ficha patrocinada o un artículo de colaboración, lo decimos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **octubre de 2026**. El orden dentro de cada grupo es alfabético; no es una calificación.
 
 ¿Eres una de estas agencias y algo cambió? ¿O crees que deberías estar? Escríbenos con la fuente y lo revisamos.
 

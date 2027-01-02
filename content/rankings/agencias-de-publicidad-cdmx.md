@@ -27,7 +27,7 @@ Por eso esta lista va por zona. Diez agencias con oficina comprobable en la capi
 - Diez agencias con oficina en CDMX: cuatro grandes redes y seis independientes o digitales.
 - Las grandes redes se concentran en Granada, Lomas, Santa Fe y Reforma. Las digitales e independientes están más repartidas: Anzures, Condesa, Benito Juárez.
 - Para el panorama nacional, con independientes premiadas y especialistas, revisa nuestro [ranking de agencias de publicidad en México](/agencias-de-publicidad-mexico/).
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -38,7 +38,7 @@ Partimos de las búsquedas reales que llegan a Publi2.0, como "agencias de publi
 
 El criterio de entrada fue tener oficina en la Ciudad de México con dirección publicada en su sitio, en un perfil de la industria (LBB, AdForum) o en prensa especializada con fecha de 2026. Para las grandes redes sumamos premios publicados por Effie México y Cannes Lions. Para las agencias digitales usamos la [guía de agencias de CDMX de Marketing4eCommerce](https://marketing4ecommerce.mx/mejores-agencias-de-publicidad-de-cdmx-ciudad-de-mexico/), actualizada en junio de 2026, y dejamos fuera las que esa guía marca como patrocinadas.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
+La fecha de corte es **octubre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
 
 ## El mapa rápido: dónde están las agencias en CDMX
 

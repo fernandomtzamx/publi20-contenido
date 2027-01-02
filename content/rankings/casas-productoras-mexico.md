@@ -27,7 +27,7 @@ Aquí separamos la paja en dos montones claros: las productoras que filman publi
 - Seleccionamos 13 casas productoras en dos grupos: publicidad y cine, series y animación.
 - Primo Content fue Casa Productora del Año en el Círculo de Oro 2024; Oriental Films lo había sido cuatro años seguidos hasta 2023.
 - Para cine y series, hay desde estudios de stop motion (Cinema Fantasma) hasta productoras con series en Apple TV (Lemon Studios).
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -40,7 +40,7 @@ Los criterios: que tenga sitio oficial activo, que opere en México en 2026 y qu
 
 Separamos dos mundos que en Google se mezclan: **publicidad** (comerciales, contenido de marca, servicios de producción) y **cine, series y animación**. Varias hacen las dos cosas; las acomodamos según lo que más muestran.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas productoras y un dato cambió, escríbenos con la fuente.
+La fecha de corte es **octubre de 2026**. **El orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas productoras y un dato cambió, escríbenos con la fuente.
 
 ## Casas productoras de publicidad
 

@@ -29,7 +29,7 @@ Si estás en el norte o en el centro, quizá te sirvan más nuestros rankings ya
 - Verificamos 7 agencias en 3 ciudades: Guadalajara (3), Mérida (2) y Puebla (2). Cada una tiene sitio activo y una segunda fuente pública.
 - En Nuevo Laredo, Torreón, Mazatlán, San Luis Potosí, Zacatecas y Chihuahua no logramos verificar al menos dos agencias, así que no publicamos esas secciones.
 - Si estás en Nuevo Laredo, la opción verificada más cercana es nuestro ranking de Monterrey.
-- Nadie pagó por aparecer y el orden dentro de cada ciudad es alfabético.
+- El orden dentro de cada ciudad es alfabético.
 </div>
 
 [TOC]
@@ -46,7 +46,7 @@ Cada candidata tuvo que pasar tres filtros:
 
 Si una ciudad no juntaba al menos dos agencias que pasaran los tres filtros, la dejamos fuera. Preferimos una sección menos que una sección con relleno.
 
-Los datos de cada agencia vienen de su sitio o de las fichas que enlazamos. Cuando un premio o un ranking aparece solo en el sitio de la propia agencia, lo decimos así. Fecha de corte: **octubre de 2026**. Nadie pagó por aparecer. Las ciudades van en orden alfabético y, dentro de cada ciudad, las agencias también; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fichas que enlazamos. Cuando un premio o un ranking aparece solo en el sitio de la propia agencia, lo decimos así. Fecha de corte: **octubre de 2026**. Las ciudades van en orden alfabético y, dentro de cada ciudad, las agencias también; no es una calificación.
 
 ¿Tienes una agencia en alguna de estas ciudades y crees que deberías estar? Escríbenos con la fuente y la revisamos para la próxima actualización.
 

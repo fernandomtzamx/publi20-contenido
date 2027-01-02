@@ -28,7 +28,7 @@ Aquí tienes 11 agencias y plataformas que sí pudimos verificar: operación en 
 - Son 11 empresas en dos grupos: plataformas y redes internacionales con operación en México, e independientes mexicanas de influencers y comunicación.
 - Si quieres pagar por resultado (registros, ventas), mira primero las plataformas con modelo CPA; si quieres una campaña de marca con producción y creadores grandes, las independientes.
 - La guía de Profeco pide que la publicidad se identifique de forma visible con etiquetas como #Publicidad; no es obligatoria, pero el artículo 32 de la Ley Federal de Protección al Consumidor sí aplica.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -41,7 +41,7 @@ Para no repetirnos, dejamos fuera a las agencias que ya viven en otros rankings 
 
 Las cifras de clientes y de creadores que cada empresa declara en su sitio o en entrevistas las citamos como lo que son: dichos de la propia agencia, con su enlace. No las comprobamos una por una.
 
-La fecha de corte es **noviembre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente y lo revisamos.
+La fecha de corte es **noviembre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente y lo revisamos.
 
 ## Plataformas y redes internacionales con operación en México
 

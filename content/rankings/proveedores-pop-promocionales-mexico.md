@@ -29,7 +29,7 @@ Esta lista ordena a nueve proveedores verificados por tipo, para que sepas a qui
 - Seleccionamos 9 proveedores en tres grupos: mayoristas de promocionales, promocionales para empresas, e impresión, POP y comunicación visual.
 - Cada uno tiene sitio oficial y una segunda señal: membresía en [AMPPRO](https://amppro.com.mx/), presencia en [Expo Publicitas 2026](https://expopublicitas.com/directorio-expositores-2026/) o una fuente sectorial.
 - Ojo: varios mayoristas venden solo a distribuidores. Si eres marca, compras a través de uno.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -44,7 +44,7 @@ La primera es [AMPPRO](https://amppro.com.mx/), la asociación que agrupa a prof
 
 También consultamos fichas sectoriales de [ABC Quality](https://abc-quality.com.mx/grafinsa/), [Retail Actual](https://www.retailactual.com/empresas/grupo-om-comunicacioacuten-visual), [Dinagraf](https://dinagraf.com.mx/listing/grupo-om-mexico-comunicacion-visual/) y [Cosmos](https://www.cosmos.com.mx/empresa/fama-impresos-f0b1.html), y la plataforma para distribuidores [Alyzta](https://alyzta.com/proveedores), que publica qué mayoristas tiene integrados.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo de proveedor y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos proveedores y un dato cambió, escríbenos con la fuente.
+La fecha de corte es **octubre de 2026**. Agrupamos por tipo de proveedor y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos proveedores y un dato cambió, escríbenos con la fuente.
 
 ## Mayoristas de promocionales
 

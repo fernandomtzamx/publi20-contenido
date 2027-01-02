@@ -30,7 +30,7 @@ Eso hicimos. Revisamos una treintena de nombres y nos quedamos con ocho que pudi
 - Incluimos 8 agencias con sede comprobada en Baja California: 4 en Tijuana y 4 en Mexicali (una de ellas con oficina también en Tijuana), cada una con sitio activo y una segunda fuente pública.
 - Si vendes a empresas o a la industria maquiladora: Conversiones, miembro corporativo de Tijuana EDC. Si eres pyme tijuanense y quieres sitio, redes y pauta con precio publicado: Grupo Gurú.
 - En Mexicali, la más veterana es Flow Marketing Group (desde 2001, con oficina también en el Valle Imperial de California).
-- Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético. Fecha de corte: diciembre de 2026.
+- El orden dentro de cada grupo es alfabético. Fecha de corte: diciembre de 2026.
 </div>
 
 [TOC]
@@ -49,7 +49,7 @@ Varias candidatas se quedaron fuera, empezando por la de Chula Vista. Otras dos 
 
 Dos avisos honestos. El primero: ninguna de las ocho muestra premios publicitarios con nombre en su sitio. Muestran certificaciones de plataformas (Google, Meta, TikTok), que no son lo mismo que un premio, y así lo tratamos. El segundo: las listas de SanDiegoRed no publican metodología; las usamos para encontrar nombres, no como aval.
 
-Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **diciembre de 2026**. Nadie pagó por aparecer, y el orden dentro de cada grupo es alfabético; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **diciembre de 2026**. El orden dentro de cada grupo es alfabético; no es una calificación.
 
 ¿Eres una de estas agencias y algo cambió? ¿O crees que deberías estar? Escríbenos con la fuente y lo revisamos.
 

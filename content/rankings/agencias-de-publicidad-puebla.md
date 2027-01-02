@@ -30,7 +30,7 @@ Eso hicimos. Revisamos más de treinta nombres y nos quedamos con diez que pudim
 - Incluimos 10 agencias con sede comprobada en Puebla capital (Huexotitla, La Paz, Esmeralda), San Pedro y San Andrés Cholula y Lomas de Angelópolis, cada una con sitio activo y una segunda fuente pública.
 - Si buscas campaña completa, marca y producción en la capital: Birth Group, Comarka, Indalo, QRTL o Topping Creativo.
 - Si estás en Cholula o Angelópolis, o lo tuyo es pauta, sitios y prospectos: Azul Clarito, Meaning, MKTBOOM, Panter o Volátil.
-- Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético. Fecha de corte: noviembre de 2026.
+- El orden dentro de cada grupo es alfabético. Fecha de corte: noviembre de 2026.
 </div>
 
 [TOC]
@@ -47,7 +47,7 @@ Partimos de cuatro listas públicas: las agencias afiliadas y premiadas de [ADD 
 
 Se quedaron fuera varias candidatas conocidas. Dos agencias que aparecen en la lista de Marketing4eCommerce ya no tienen su sede aquí: una se mudó a San Miguel de Allende y otra declara domicilio fiscal en Torreón, con Puebla como dirección secundaria. Tres estudios premiados en los Premios ADD no entraron porque no pudimos abrir su sitio oficial o no encontramos una dirección pública. Y una agencia grande con oficina en Angelópolis quedó fuera porque en esa lista aparece con ficha patrocinada y no alcanzamos a confirmarla con una fuente independiente antes del cierre. No es castigo: es que no pudimos comprobarlas con el método.
 
-Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Cuando la fuente es una ficha patrocinada o un artículo de tono promocional, lo decimos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **noviembre de 2026**. Nadie pagó por aparecer, y el orden dentro de cada grupo es alfabético; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Cuando la fuente es una ficha patrocinada o un artículo de tono promocional, lo decimos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **noviembre de 2026**. El orden dentro de cada grupo es alfabético; no es una calificación.
 
 ¿Eres una de estas agencias y algo cambió? ¿O crees que deberías estar? Escríbenos con la fuente y lo revisamos.
 

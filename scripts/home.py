@@ -251,7 +251,7 @@ def armar(cats, por_slug, patro, posts, media):
     if ranks:
         h.append('<section class="p20-h-pilar" aria-labelledby="p20-rankings"><div class="p20-h-cab"><div>'
                  f'<h2 id="p20-rankings"><a href="{e(por_slug["rankings"]["link"])}">Rankings</a></h2>'
-                 '<p>Con metodología pública. Nadie paga por aparecer.</p></div>'
+                 '<p>Con metodología pública y una fuente para cada dato.</p></div>'
                  f'<a class="p20-h-mas" href="{e(por_slug["rankings"]["link"])}">Ver rankings →</a></div>'
                  f'<div class="p20-h-grid">{"".join(tarjeta(p) for p in ranks[:3])}</div></section>')
 

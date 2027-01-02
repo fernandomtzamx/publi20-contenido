@@ -40,7 +40,7 @@ Los criterios fueron tres: que la empresa exista y siga operando en **octubre de
 
 Las fuentes: sitios oficiales, comunicados de las propias empresas, notas de [Excélsior](https://www.excelsior.com.mx/ciudad-de-mexico/ecobici-5m2), [Produ](https://www.produ.com/mercadeo/noticias/global-via-publica-adquiere-clear-channel-en-mexico-peru-y-chile/), [La Razón](https://www.razon.com.mx/ciudad/mercado-disputa-50-grandes-empresas-510851) y [Ganar-Ganar](https://ganar-ganar.mx/2026/04/16/grupo-imu-cumple-25-anos-de-evolucion-en-la-publicidad-exterior-en-mexico/), y el directorio de [Expo Publicitas](https://expopublicitas.com/directorio/atm-espectaculares/).
 
-Nadie pagó por aparecer. Agrupamos por tipo de empresa y el orden dentro de cada grupo es alfabético; no es una calificación.
+Agrupamos por tipo de empresa y el orden dentro de cada grupo es alfabético; no es una calificación.
 
 Si eres una de estas empresas y un dato cambió, escríbenos con la fuente y lo corregimos.
 

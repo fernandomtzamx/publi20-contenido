@@ -27,7 +27,7 @@ La pregunta real no es cuál es la mejor agencia de comunicación en México. Es
 - Seleccionamos 12 agencias en tres grupos: integrales (360), consultoras de comunicación y relaciones públicas, y especialistas por industria o disciplina.
 - Una 360 te ahorra coordinación; un especialista te da profundidad. Casi nadie necesita las dos cosas al mismo tiempo en el mismo tema.
 - Cada dato tiene enlace: sitio oficial, premios publicados o prensa con fecha.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -38,7 +38,7 @@ Partimos de lo que la gente busca cuando llega a Publi2.0: "agencias de comunica
 
 Para no repetirnos, dejamos fuera a las agencias que ya aparecen en nuestro ranking de [agencias de publicidad en México](/agencias-de-publicidad-mexico/) y en el de [agencias de inbound marketing](/agencias-inbound-marketing-mexico/). Si lo tuyo es una campaña creativa de alto perfil o un retainer de HubSpot, empieza por esas listas.
 
-Algunas empresas que la gente busca no entraron porque no pudimos confirmar, con un sitio oficial y una segunda fuente, que operen hoy como agencias de comunicación o marketing en México. La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
+Algunas empresas que la gente busca no entraron porque no pudimos confirmar, con un sitio oficial y una segunda fuente, que operen hoy como agencias de comunicación o marketing en México. La fecha de corte es **octubre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente.
 
 ## Agencias integrales (360)
 

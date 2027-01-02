@@ -30,7 +30,7 @@ Eso hicimos. Revisamos una veintena de nombres y nos quedamos con nueve que pudi
 - Incluimos 9 agencias con sede comprobada: 5 en León y 4 en Irapuato, Celaya, Guanajuato capital y San Miguel de Allende, cada una con sitio activo y una segunda fuente pública.
 - Si vendes calzado, moda o cualquier producto en línea y marketplaces: LIEVANT. Si buscas sitio, pauta y redes para una pyme leonesa: DIGDAN, Marketing Digital CEO o Quimaira.
 - Fuera de León: Genicrea (Celaya), Intermedia Digital Studio (Irapuato, fuerte en producción), Invisible Colectivo (Guanajuato) y Elūvia Marketing (San Miguel, para turismo y bienes raíces).
-- Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético. Fecha de corte: diciembre de 2026.
+- El orden dentro de cada grupo es alfabético. Fecha de corte: diciembre de 2026.
 </div>
 
 [TOC]
@@ -49,7 +49,7 @@ Varias candidatas se quedaron fuera. Una agencia muy visible en búsquedas de Le
 
 Un aviso honesto: ninguna de las nueve muestra premios publicitarios propios en su sitio. Muestran certificaciones de plataformas (Google, Meta, Shopify), que no son lo mismo que un premio, y así lo tratamos. También usamos Leadstal como fuente secundaria en tres casos; es un directorio que cobra por dar de alta una ficha, así que lo tomamos como señal de que la empresa existe, no como reseña.
 
-Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **diciembre de 2026**. Nadie pagó por aparecer, y el orden dentro de cada grupo es alfabético; no es una calificación.
+Los datos de cada agencia vienen de su sitio o de las fuentes que enlazamos. Si un dato no tenía fuente, no lo escribimos. Fecha de corte: **diciembre de 2026**. El orden dentro de cada grupo es alfabético; no es una calificación.
 
 ¿Eres una de estas agencias y algo cambió? ¿O crees que deberías estar? Escríbenos con la fuente y lo revisamos.
 

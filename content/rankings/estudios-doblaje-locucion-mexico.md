@@ -29,7 +29,7 @@ Por eso este ranking es corto. Son 6 estudios, todos con sitio oficial que abrim
 - Seleccionamos 6 estudios en dos grupos: redes internacionales de doblaje con estudio en México y casas mexicanas de doblaje y postproducción de sonido.
 - Iyuno abrió en 2024 un estudio de unos 2,000 m² en la Ciudad de México; VSI tiene 10 salas Dolby 5.1 en Coyoacán.
 - Si buscabas Candiani Dubbing Studios, no encontramos sitio oficial ni fuente que lo verificara, así que no aparece.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -42,7 +42,7 @@ Los criterios fueron tres. Que tenga sitio oficial activo, que opere en México 
 
 Separamos dos tipos de estudio. Las **redes internacionales de doblaje** que tienen salas propias en México y las **casas mexicanas de doblaje y postproducción de sonido**, que además de doblar mezclan audio para cine, series y publicidad.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos estudios y un dato cambió, escríbenos con la fuente.
+La fecha de corte es **octubre de 2026**. **El orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos estudios y un dato cambió, escríbenos con la fuente.
 
 ## Redes internacionales de doblaje con estudio en México
 

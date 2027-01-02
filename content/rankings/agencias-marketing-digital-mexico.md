@@ -28,7 +28,7 @@ Aquí tienes 11 agencias que sí pudimos verificar: sitio activo, oficina en Mé
 - Son 11 agencias en tres grupos: unidades digitales de redes globales, independientes mexicanas de digital y contenido, y especialistas en pauta, performance y comercio electrónico.
 - Si tu problema es vender hoy con pauta medible, empieza por el tercer grupo; si es construir marca en redes y contenido, por el segundo; si tienes varios países y mucho presupuesto, por el primero.
 - Cada dato tiene enlace: sitio oficial, premios IAB Mixx o Effie, lista Google Partner Premier 2026 o prensa con fecha.
-- El orden dentro de cada grupo es alfabético. Nadie pagó por aparecer.
+- El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -41,7 +41,7 @@ Sobre la insignia Google Partner Premier: según ese mismo artículo, la obtiene
 
 Para no repetirnos, dejamos fuera a las agencias que ya aparecen en nuestros rankings de [agencias de inbound marketing](/agencias-inbound-marketing-mexico/), [agencias de publicidad en México](/agencias-de-publicidad-mexico/) y [agencias de comunicación](/agencias-de-marketing-mexico/). Si lo tuyo es HubSpot y generación de leads B2B, empieza por el de inbound.
 
-La fecha de corte es **octubre de 2026**. Nadie pagó por aparecer. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente y lo revisamos.
+La fecha de corte es **octubre de 2026**. Agrupamos por tipo y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres una de estas agencias y un dato cambió, escríbenos con la fuente y lo revisamos.
 
 ## Unidades digitales de redes globales
 

@@ -29,7 +29,7 @@ sobre:
   texto: >-
     Publi2.0 es un medio editorial independiente sobre publicidad, mercadotecnia, negocios y emprendimiento
     en México. Lo edita Fernando Arturo Martínez Aguilar. Cada dato lleva su fuente, el contenido patrocinado se señala
-    como tal y nadie paga por aparecer en un ranking.
+    como tal.
   contacto: "contacto@publi20.com"
 
 # Página que se usa como portada (slug). El script la crea si no existe.

@@ -30,7 +30,7 @@ Aquí van ocho estudios que pudimos comprobar uno por uno, separados por lo que 
 - 8 estudios con sitio activo y al menos una fuente externa, en tres grupos: stop motion, animación de personajes y series, y motion graphics para marcas.
 - Si quieres una pieza artesanal en stop motion, mira Cinema Fantasma y El Taller del Chucho.
 - Si necesitas personajes 3D o 2D con calidad de serie, Exodo y Mighty, ambos en Guadalajara.
-- Para explicativos, contenido de redes y CGI para campañas: Explaintoon, Hola Combo, Cinética y Arteria. Nadie pagó por aparecer y el orden dentro de cada grupo es alfabético.
+- Para explicativos, contenido de redes y CGI para campañas: Explaintoon, Hola Combo, Cinética y Arteria. El orden dentro de cada grupo es alfabético.
 </div>
 
 [TOC]
@@ -45,7 +45,7 @@ Partimos de las selecciones y premiaciones del sector (el [Festival de Annecy](h
 2. **Operación en México comprobable**, con ciudad en su sitio o en una fuente pública.
 3. **Una segunda fuente** además de su propio sitio: un festival, un premio, prensa o un perfil verificado.
 
-Los datos de cada estudio vienen de las fuentes enlazadas. Cuando algo es una afirmación del propio estudio, lo decimos. Fecha de corte: **noviembre de 2026**. Nadie pagó por aparecer, y **el orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos estudios y un dato cambió, escríbenos con la fuente.
+Los datos de cada estudio vienen de las fuentes enlazadas. Cuando algo es una afirmación del propio estudio, lo decimos. Fecha de corte: **noviembre de 2026**. **El orden dentro de cada grupo es alfabético; no es una calificación**. Si eres uno de estos estudios y un dato cambió, escríbenos con la fuente.
 
 ## Estudios de stop motion
 

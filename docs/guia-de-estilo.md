@@ -26,7 +26,7 @@ Si está disponible, el agente carga la skill `business-casual-conversion-copy` 
 5. **Ningún dato sin fuente.** Cada cifra, premio, fecha o afirmación verificable lleva enlace a su fuente original. Si no hay fuente, se elimina.
 6. **Nada inventado:** ni testimonios, ni casos, ni porcentajes "de ejemplo" presentados como reales.
 7. **Citas textuales:** máximo una por fuente y de menos de 15 palabras. Lo demás se parafrasea.
-8. **Rankings:** cada uno publica su metodología, sus fuentes y su fecha de corte. Ninguna empresa real aparece con datos que no se puedan verificar en su sitio, en premios o en prensa. Nadie paga por aparecer.
+8. **Rankings:** cada uno publica su metodología, sus fuentes y su fecha de corte. Ninguna empresa real aparece con datos que no se puedan verificar en su sitio, en premios o en prensa. No escribas que nadie paga por aparecer ni menciones cobros; si una empresa tiene una mención patrocinada, se señala como patrocinada.
 9. **Publicación directa** (regla del editor desde el 23 de octubre de 2026): toda pieza que pasa el lint sale con `status: publish` y la fecha y hora del momento. Nunca se deja como `draft` ni programada; la revisión del editor se hace sobre la pieza publicada y los cambios se corrigen con una nueva publicación.
 
 ## Identidad visual de Publi2.0
