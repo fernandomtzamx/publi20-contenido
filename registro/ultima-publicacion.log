@@ -1,20 +1,17 @@
-fecha: 2026-12-23T12:29:49Z
-commit: cca0498da38db382a6e9b1e6ecee12009ced3741
+fecha: 2027-01-02T14:25:30Z
+commit: 42752f8a7652cf8e2ecc8e1128bb2abf5340b44b
 evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/51332460031
+run: https://github.com/fernandomtzamx/publi20-contenido/actions/runs/53310249690
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 GEMINI_API_KEY: presente
-Argumentos: content/rankings/agencias-de-publicidad-tijuana.md 
+Argumentos: content/rankings/agencias-performance-marketing-mexico.md 
 Endpoint: https://www.publi20.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: Tijuana
-  + etiqueta creada: Mexicali
-  + etiqueta creada: Baja California
-  + imagen subida: agencias-de-publicidad-tijuana-portada.png (id 10002)
-content/rankings/agencias-de-publicidad-tijuana.md: post creada (future) id=10003 https://www.publi20.com/?p=10003
-  SEO Rank Math: 200 palabra clave: agencias de publicidad en tijuana
+  + imagen subida: agencias-performance-marketing-mexico-portada-v2.png (id 10020)
+content/rankings/agencias-performance-marketing-mexico.md: post actualizada (publish) id=9605 https://www.publi20.com/rankings/agencias-performance-marketing-mexico/
+  SEO Rank Math: 200 palabra clave: agencias de pauta digital mexico
